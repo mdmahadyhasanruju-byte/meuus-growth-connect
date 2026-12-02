@@ -5,7 +5,7 @@ import { createFileRoute, redirect } from "@tanstack/react-router";
 export const Route = createFileRoute("/")({
   beforeLoad: () => {
     throw redirect({
-      href: "/ayat-al-khalq/",
+      href: "https://meuus.org/ayat-al-khalq/",
       statusCode: 308,
     });
   },
