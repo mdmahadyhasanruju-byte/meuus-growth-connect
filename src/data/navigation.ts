@@ -1,5 +1,5 @@
 export const PRIMARY_NAVIGATION = [
-  { kind: "link", to: "/", label: "Home" },
+  { kind: "link", to: "/home", label: "Home" },
   { kind: "link", to: "/foundation", label: "Foundation" },
   { kind: "link", to: "/ecosystem", label: "Ecosystem" },
   { kind: "explore", label: "Explore" },
@@ -11,7 +11,7 @@ export const EXPLORER_NAVIGATION_GROUPS = [
     id: "start-here",
     title: "Start Here",
     links: [
-      { to: "/", label: "meUus Home" },
+      { to: "/home", label: "meUus Home" },
       { to: "/start", label: "Start with meUus" },
       { to: "/knowledge-before-action", label: "Knowledge Before Action" },
       { to: "/one-word-start", label: "One Word Start" },
