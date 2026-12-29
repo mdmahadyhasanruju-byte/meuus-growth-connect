@@ -11,7 +11,7 @@ export const Route = createFileRoute("/privacy")({
       {
         name: "description",
         content:
-          "Privacy information for the meUus public foundation, browser-local Journey, and bounded authenticated app pilot.",
+          "Privacy information for the meUus public foundation, browser-local Journey, and the evidence limits of the bounded app release.",
       },
       { property: "og:title", content: "Privacy — meUus" },
       {
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/privacy")({
 const PRIVACY_POINTS = [
   "meUus currently provides a public foundation and bounded prototypes.",
   "Current Journey progress is browser-local unless a page clearly says otherwise.",
-  "A bounded authenticated meUus.app pilot includes sign-in, Dashboard, Profile, authenticated records, and Growth Paths. This does not mean public AI analysis, full DLAS services, payments, subscriptions, rewards, or broader platform services are live.",
+  "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This source record is not a fresh end-to-end acceptance test and does not establish authenticated-record persistence, session restoration, or sign-out behavior. The existing domain aliases point to an earlier READY release; the newest deployment candidate is BLOCKED and has no production target.",
   "This initial public privacy page does not yet document every pilot data flow, storage location, retention period, deletion process, or service provider. Do not submit sensitive personal information until the applicable notice explains these points.",
   "Expression-of-interest forms, if used, are manual and should not include sensitive personal information unless specifically requested and explained.",
   "Visitors should avoid entering medical, legal, financial, emergency, identity-sensitive, or highly personal information into public forms.",
@@ -67,7 +67,7 @@ function PrivacyPage() {
           <SectionHeading
             eyebrow="Current truth"
             title="Use current meUus surfaces with care."
-            subtitle="The public foundation, browser-local Journey, and bounded authenticated app pilot are distinct. This initial notice states its limits and is not a complete technical privacy notice for every pilot data flow."
+            subtitle="The public foundation, browser-local Journey, and bounded app release are distinct. The app capability manifest records a bounded set of LIVE_PRODUCTION features, but this initial notice is not a complete technical privacy notice for every pilot data flow."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {PRIVACY_POINTS.map((point) => (
