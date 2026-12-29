@@ -28,7 +28,7 @@ const CONSENT_POINTS = [
   "Consent means understanding what is live, what is not live, and what happens before sharing information.",
   "Current public Journey is browser-local.",
   "Current public forms and interest routes are manual review only.",
-  "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This is a source status, not fresh end-to-end acceptance; authenticated-record persistence, session restoration, and sign-out were not re-tested in this review. Public AI analysis, DLAS service, payments, subscriptions, rewards, and broader autonomous features are not established as live.",
+  "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This is a source status, not fresh end-to-end acceptance and does not establish which capabilities the currently aliased release serves; that release's source provenance is unresolved. Authenticated-record persistence, session restoration, and sign-out were not re-tested in this review. Public AI analysis, DLAS service, payments, subscriptions, rewards, and broader autonomous features are not established as live.",
   "Users can pause, leave, or avoid submitting information.",
   "For minors, guardians or parents should be involved before sharing information.",
 ] as const;
