@@ -17,7 +17,7 @@ export const Route = createFileRoute("/privacy")({
       {
         property: "og:description",
         content:
-          "Privacy information for the current meUus public foundation and browser-local prototype layers.",
+          "Privacy information for the meUus public foundation, browser-local Journey, and bounded authenticated app pilot.",
       },
     ],
   }),
