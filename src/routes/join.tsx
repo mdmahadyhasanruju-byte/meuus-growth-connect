@@ -125,7 +125,7 @@ function JoinPage() {
         <div className="mx-auto max-w-3xl rounded-3xl border-hairline bg-card/40 p-8 text-center">
           <h3 className="font-serif text-2xl text-foreground">Not sure where you fit?</h3>
           <p className="mt-2 text-foreground/65">
-            Write to us anyway. If the intention is real, there is a seat.
+            Write to us anyway. Interest is reviewed manually; a role or place is not guaranteed.
           </p>
           <Link to="/" className="mt-5 inline-flex items-center gap-2 text-sm text-[var(--gold)]">
             Back home <ArrowRight className="h-4 w-4" />
