@@ -37,3 +37,11 @@ test("consent page does not present manifest status as fresh acceptance", async 
   expect(source).toContain("Do not submit sensitive personal information through a feature");
   expect(source).not.toContain("A bounded authenticated app pilot is live");
 });
+
+
+test("consent metadata uses the bounded app release wording", async () => {
+  const source = await readRoute("consent");
+
+  expect(source).toContain("bounded app release.");
+  expect(source).not.toContain("bounded authenticated app pilot.");
+});
