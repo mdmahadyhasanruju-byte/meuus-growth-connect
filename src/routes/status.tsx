@@ -169,7 +169,7 @@ function StatusPage() {
               href="https://www.meuus.app/"
               className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-glow-violet"
             >
-              Open verified meUus App <ArrowRight className="h-4 w-4" />
+              Open meUus.app domain alias <ArrowRight className="h-4 w-4" />
             </a>
             <a
               href="https://meuussoul.com/dlas"
