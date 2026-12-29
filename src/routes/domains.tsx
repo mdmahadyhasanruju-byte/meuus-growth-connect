@@ -60,13 +60,14 @@ const DOMAINS = [
   {
     domain: "meuus.app",
     label: "Reflect + Act",
-    status: "Live bounded pilot",
+    status: "Existing production alias · bounded release",
     summary:
-      "The current bounded authenticated Reflect + Act surface, with wider platform directions still in development.",
+      "The Reflect + Act domain retains aliases to an earlier READY production release. The newest deployment candidate is blocked, so current release status and feature acceptance must be read carefully.",
     points: [
-      "The current app destination is https://www.meuus.app/; meuus.org/app remains a truth-bounded gateway.",
-      "A browser-local Journey also remains available on the public UNDERSTAND surface.",
-      "The bounded authenticated pilot is real; broader AI, DLAS runtime, marketplace, payments, subscriptions, rewards, certifications, and automated-authority claims remain separate until specifically verified.",
+      "The app destination is https://www.meuus.app/; meuus.org/app remains a truth-bounded gateway.",
+      "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This website review did not rerun those user flows.",
+      "The aliases remain on a READY deployment created 27 November 2026 (Bangladesh time); the newest deployment candidate, created 16 December 2026 (Bangladesh time), is BLOCKED and has no production target. Exact source-to-deployment commit provenance remains unresolved.",
+      "A browser-local Journey also remains available on the public UNDERSTAND surface. Public AI, a DLAS service, marketplace execution, payments, subscriptions, rewards, certifications, and automated-authority claims are not established by the app release.",
     ],
     links: [
       { to: "/app", label: "App gateway" },
@@ -102,6 +103,11 @@ const STATUS_LABELS = [
     label: "Browser-local",
     meaning:
       "Current progress remains in the visitor’s browser unless the page clearly states otherwise.",
+  },
+  {
+    label: "Production alias",
+    meaning:
+      "A domain currently points to a production deployment. The alias alone does not prove that every feature works now or that a newer deployment candidate is serving production.",
   },
   {
     label: "Gateway",
