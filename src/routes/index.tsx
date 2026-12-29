@@ -233,7 +233,7 @@ function ProductPreview() {
           <CheckCircle2 className="h-5 w-5" />
         </span>
         <span>
-          <span className="block text-xs font-bold text-slate-900">Bounded pilot</span>
+          <span className="block text-xs font-bold text-slate-900">Repository capability record</span>
           <span className="block text-[0.65rem] text-slate-500">End-to-end flow acceptance pending</span>
         </span>
       </div>
