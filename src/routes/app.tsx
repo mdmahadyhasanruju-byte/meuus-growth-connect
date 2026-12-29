@@ -11,41 +11,44 @@ export const Route = createFileRoute("/app")({
       {
         name: "description",
         content:
-          "The current meUus App is a bounded authenticated pilot for sign-in, Dashboard, Profile, Growth Paths, and responsible next-step work. The wider envisioned platform remains in development.",
+          "The meUus App domain retains an alias to an earlier READY release. The app capability manifest marks a bounded set of features LIVE_PRODUCTION, while the newest deployment candidate is BLOCKED and this website review has not rerun the user flows.",
       },
       { property: "og:title", content: "meUus App — Reflect + Act" },
       {
         property: "og:description",
-        content: "A live bounded authenticated pilot inside the developing meUus ecosystem.",
+        content: "An existing production alias for a bounded app release, with current deployment and acceptance limits stated openly.",
       },
     ],
   }),
   component: AppPage,
 });
 
-const AVAILABLE_NOW = [
+const MANIFEST_RECORDED_CAPABILITIES = [
   {
-    title: "Sign in and return",
-    body: "The accepted pilot evidence supports authentication, session restoration after reopen, and sign-out/session clearance.",
+    title: "Authentication",
+    body: "The app capability manifest records authentication as LIVE_PRODUCTION. This public website review did not rerun sign-in, account creation, session restoration, or sign-out.",
     icon: ShieldCheck,
   },
   {
     title: "Dashboard and Profile",
-    body: "The bounded authenticated surface includes Dashboard and Profile flows rather than only a public placeholder.",
+    body: "The app capability manifest records Dashboard and Profile as LIVE_PRODUCTION. Their current end-to-end behaviour was not independently re-tested in this website review.",
     icon: UserRound,
   },
   {
-    title: "Growth Paths",
-    body: "Growth Path navigation is part of the current bounded app experience and remains separate from claims about the whole future platform.",
+    title: "Journey and Growth Paths",
+    body: "The app capability manifest records Journey/Growth Paths as LIVE_PRODUCTION. That source status does not establish that broader DLAS, AI, marketplace, or automation services are live.",
     icon: Map,
   },
 ] as const;
 
 const STILL_BOUNDED = [
   "The whole envisioned meUus platform is not being declared complete.",
+  "The starting-point feature is separately recorded as a private, authorized-account pilot: browser-local, without database or cross-device persistence, and not independently verified.",
+  "The capability manifest is a source record, not a substitute for a fresh end-to-end acceptance test.",
+  "The existing domain aliases remain on an earlier READY release; the newest deployment candidate is BLOCKED and has no production target.",
   "No automated diagnosis, human-worth scoring, or professional judgment authority.",
-  "No claim that the full DLAS runtime is publicly validated or operating as an assessment service.",
-  "No claim that broad autonomous AI agents, marketplace automation, payments, rewards, subscriptions, or certifications are fully live.",
+  "No claim that a public DLAS assessment service or public AI analysis runtime is live.",
+  "No claim that marketplace execution, payments, rewards, subscriptions, or certifications are fully live.",
   "Production, database, and future migration changes remain evidence-gated.",
 ] as const;
 
@@ -57,17 +60,19 @@ function AppPage() {
         <div className="relative z-10 max-w-4xl animate-fade-up">
           <div className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-4 py-1.5 text-xs uppercase tracking-[0.3em] text-foreground/70">
             <CircleDot className="h-3 w-3 text-[var(--gold)]" />
-            Reflect + Act · Live bounded pilot
+            Reflect + Act · Existing production alias
           </div>
           <h1 className="mt-6 font-serif text-5xl font-medium leading-[1.02] sm:text-7xl">
             meUus App{" "}
-            <span className="italic text-gradient-violet">is available as a bounded pilot.</span>
+            <span className="italic text-gradient-violet">has an existing alias to a bounded production release.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-foreground/70">
-            The current app supports an authenticated starting point, Dashboard, Profile, session
-            restoration, and Growth Paths. That evidence is real, while the wider Intelligence OS,
-            automation, marketplace, payments, and future DLAS directions remain separate from the
-            present claim.
+            The app capability manifest marks authentication, Dashboard, Profile, and
+            Journey/Growth Paths as LIVE_PRODUCTION. The domain aliases still point to an earlier
+            READY release, while the newest deployment candidate is BLOCKED and has no production
+            target. This page review did not rerun user flows, and exact source-to-deployment
+            commit provenance remains unresolved. The wider Intelligence OS, public AI, DLAS,
+            marketplace, and payments remain separate from this bounded release.
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
             <a
@@ -90,12 +95,12 @@ function AppPage() {
         <div className="mx-auto max-w-6xl">
           <SectionHeading
             align="center"
-            eyebrow="What is supported now"
-            title="A real authenticated slice, not a claim that everything is finished."
+            eyebrow="What the source records"
+            title="Manifest status is not the same as a fresh acceptance test."
             subtitle="Claim ≤ Evidence remains the boundary."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-3">
-            {AVAILABLE_NOW.map((item) => {
+            {MANIFEST_RECORDED_CAPABILITIES.map((item) => {
               const Icon = item.icon;
               return (
                 <article key={item.title} className="rounded-2xl border-hairline bg-card/45 p-6">
@@ -113,8 +118,8 @@ function AppPage() {
         <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
           <SectionHeading
             eyebrow="Current boundary"
-            title="Live bounded pilot does not mean the full future platform is live."
-            subtitle="The app can be useful now while deeper systems remain under controlled integration."
+            title="A bounded release does not mean the full future platform is live."
+            subtitle="The existing alias, manifest status, and latest deployment state are distinct pieces of evidence."
           />
           <div className="space-y-3">
             {STILL_BOUNDED.map((item) => (
