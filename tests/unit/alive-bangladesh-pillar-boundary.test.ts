@@ -23,6 +23,6 @@ test("aLive pillar links only to preserved source and historical synthetic evide
   expect(aLiveBlock).toContain("Inspect preserved prototype source");
   expect(aLiveBlock).toContain("docs/TEST_EVIDENCE.md");
   expect(aLiveBlock).toContain("docs/LIVE_E2E_TEST.md");
-  expect(aLiveBlock.replace(/\\s+/g, " ")).toContain("They are not current production verification");
+  expect(aLiveBlock.replace(/\s+/g, " ")).toContain("They are not current production verification");
   expect(aLiveBlock).not.toContain("alive-bangladesh-coordinator-meta-a.vercel.app");
 });
