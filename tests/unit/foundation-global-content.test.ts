@@ -17,8 +17,12 @@ test("foundation page explains the connected ecosystem without stale execution i
   expect(source).toContain("meuussoul.com");
   expect(source).toContain("meuus.app");
   expect(source).toContain("The designated application surface for reflection and action.");
-  expect(source).toContain("current alias release provenance and feature-level acceptance remain under verification");
-  expect(source).toContain("repository capability records do not establish what the live alias serves");
+  expect(source).toContain(
+    "current alias release provenance and feature-level acceptance remain under verification",
+  );
+  expect(source).toContain(
+    "repository capability records do not establish what the live alias serves",
+  );
   expect(source).toContain("rujbel.org");
 
   for (const layer of [
@@ -83,7 +87,9 @@ test("global page presents geographic horizons without unsupported market counte
   expect(source).toContain('createFileRoute("/global")');
   expect(source).toContain("not a launch schedule");
   expect(source).toContain("market-size estimate");
-  expect(source).toContain("No live hiring, counselling, placement, or remittance service is implied.");
+  expect(source).toContain(
+    "No live hiring, counselling, placement, or remittance service is implied.",
+  );
 
   for (const unsupportedCounter of [
     "170M+",
