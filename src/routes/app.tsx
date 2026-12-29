@@ -11,7 +11,7 @@ export const Route = createFileRoute("/app")({
       {
         name: "description",
         content:
-          "The meUus App domain retains an alias to an earlier READY release. The app capability manifest marks a bounded set of features LIVE_PRODUCTION, while the newest deployment candidate is BLOCKED and this website review has not rerun the user flows.",
+          "The meUus App domain retains an alias to an earlier READY release. The app repository capability manifest marks a bounded set of features LIVE_PRODUCTION, while the newest deployment candidate is BLOCKED and this website review has not rerun the user flows.",
       },
       { property: "og:title", content: "meUus App — Reflect + Act" },
       {
@@ -26,17 +26,17 @@ export const Route = createFileRoute("/app")({
 const MANIFEST_RECORDED_CAPABILITIES = [
   {
     title: "Authentication",
-    body: "The app capability manifest records authentication as LIVE_PRODUCTION. This public website review did not rerun sign-in, account creation, session restoration, or sign-out.",
+    body: "The app repository capability manifest records authentication as LIVE_PRODUCTION. This public website review did not rerun sign-in, account creation, session restoration, or sign-out.",
     icon: ShieldCheck,
   },
   {
     title: "Dashboard and Profile",
-    body: "The app capability manifest records Dashboard and Profile as LIVE_PRODUCTION. Their current end-to-end behaviour was not independently re-tested in this website review.",
+    body: "The app repository capability manifest records Dashboard and Profile as LIVE_PRODUCTION. Their current end-to-end behaviour was not independently re-tested in this website review.",
     icon: UserRound,
   },
   {
     title: "Journey and Growth Paths",
-    body: "The app capability manifest records Journey/Growth Paths as LIVE_PRODUCTION. That source status does not establish that broader DLAS, AI, marketplace, or automation services are live.",
+    body: "The app repository capability manifest records Journey/Growth Paths as LIVE_PRODUCTION. That source status does not establish that broader DLAS, AI, marketplace, or automation services are live.",
     icon: Map,
   },
 ] as const;
@@ -67,7 +67,7 @@ function AppPage() {
             <span className="italic text-gradient-violet">has an existing alias to a bounded production release.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-foreground/70">
-            The app capability manifest marks authentication, Dashboard, Profile, and
+            The app repository capability manifest marks authentication, Dashboard, Profile, and
             Journey/Growth Paths as LIVE_PRODUCTION. The domain aliases still point to an earlier
             READY release, while the newest deployment candidate is BLOCKED and has no production
             target. This page review did not rerun user flows, and exact source-to-deployment
