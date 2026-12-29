@@ -11,7 +11,7 @@ export const Route = createFileRoute("/consent")({
       {
         name: "description",
         content:
-          "Consent boundary for the meUus public foundation, browser-local Journey, and bounded authenticated app pilot.",
+          "Consent boundary for the meUus public foundation, browser-local Journey, and bounded app release.",
       },
       { property: "og:title", content: "Consent — meUus" },
       {
@@ -28,7 +28,7 @@ const CONSENT_POINTS = [
   "Consent means understanding what is live, what is not live, and what happens before sharing information.",
   "Current public Journey is browser-local.",
   "Current public forms and interest routes are manual review only.",
-  "A bounded authenticated app pilot is live. Its sign-in, profile, and authenticated-record flows are separate from public AI analysis, full DLAS, payments, subscriptions, rewards, and broader autonomous features that are not verified as live.",
+  "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This is a source status, not fresh end-to-end acceptance; authenticated-record persistence, session restoration, and sign-out were not re-tested in this review. Public AI analysis, DLAS service, payments, subscriptions, rewards, and broader autonomous features are not established as live.",
   "Users can pause, leave, or avoid submitting information.",
   "For minors, guardians or parents should be involved before sharing information.",
 ] as const;
@@ -76,7 +76,7 @@ function ConsentPage() {
           <SectionHeading
             eyebrow="Current consent truth"
             title="Understand the surface before sharing information."
-            subtitle="A bounded authenticated app pilot is live. Each surface must explain what information it uses, why it is needed, how it is handled, and how a person can pause or seek removal before asking for more information."
+            subtitle="The app capability manifest records a bounded set of features as LIVE_PRODUCTION, but that source status is not a fresh end-to-end acceptance test. Each surface must explain what information it uses, why it is needed, how it is handled, and how a person can pause or seek removal before asking for more information."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {CONSENT_POINTS.map((point) => (
