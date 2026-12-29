@@ -1,0 +1,57 @@
+import { expect, test } from "bun:test";
+import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+
+async function readRoute(route: string) {
+  const sourcePath = fileURLToPath(new URL(`../../src/routes/${route}.tsx`, import.meta.url));
+  return readFile(sourcePath, "utf8");
+}
+
+test("foundation page explains the connected ecosystem without stale execution instructions", async () => {
+  const source = await readRoute("foundation");
+
+  expect(source).toContain('createFileRoute("/foundation")');
+  expect(source).toContain("Connecting");
+  expect(source).toContain("Claim ≤ Evidence");
+  expect(source).toContain("meuus.org");
+  expect(source).toContain("meuussoul.com");
+  expect(source).toContain("meuus.app");
+  expect(source).toContain("rujbel.org");
+
+  for (const pillar of [
+    "Legal Hub",
+    "Business Hub",
+    "Unemployment Buster",
+    "Mind Beautifier",
+    "Drug Buster",
+    "Family Harmony",
+    "Green Solutions",
+    "Idea Lab",
+    "aLive Bangladesh",
+  ]) {
+    expect(source).toContain(pillar);
+  }
+
+  expect(source).not.toContain("NEXT_SEVEN");
+  expect(source).not.toContain("Before Founding");
+  expect(source).not.toContain("family property");
+});
+
+test("global page presents geographic horizons without unsupported market counters", async () => {
+  const source = await readRoute("global");
+
+  expect(source).toContain('createFileRoute("/global")');
+  expect(source).toContain("not a launch schedule");
+  expect(source).toContain("not a market-size estimate");
+  expect(source).toContain("No live hiring, counselling, placement, or remittance service is implied.");
+
+  for (const unsupportedCounter of [
+    "170M+",
+    "3M+ diaspora",
+    "1.8B+ region",
+    "Billions",
+    "Infinite",
+  ]) {
+    expect(source).not.toContain(unsupportedCounter);
+  }
+});
