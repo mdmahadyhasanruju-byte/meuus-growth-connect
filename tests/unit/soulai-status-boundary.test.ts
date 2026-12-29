@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 test("the public SoulAI status page is informational and does not expose a chat route", async () => {
   const sourcePath = fileURLToPath(new URL("../../src/routes/soulai-test.tsx", import.meta.url));
-  const source = await readFile(sourcePath, "utf8");
+  const source = (await readFile(sourcePath, "utf8")).replace(/\s+/g, " ");
 
   expect(source).toContain("This meUus.org page is informational only");
   expect(source).toContain("does not host a chat interface or submit");
