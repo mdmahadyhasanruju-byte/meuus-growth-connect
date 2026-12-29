@@ -23,7 +23,7 @@ test("app source manifest is not presented as proof of features on the older pub
   );
   expect(app).toContain("this manifest does not establish which features that");
   expect(app).toContain("served capabilities remain unverified");
-  expect(domains).toContain("does not establish which features that alias serves");
+  expect(domains).toContain("repository manifest is not proof of the features served by the alias");
 });
 
 test("shared navigation and app gateway do not label the unresolved alias as a live pilot", async () => {
