@@ -35,9 +35,9 @@ function SoulAiTestPage() {
         </h1>
         <p className="mt-6 text-base leading-8 text-foreground/75">
           A separate production preview is configured on an unlisted, no-index subdomain at
-          soulai.meuussoul.com. It is directly reachable without login or access control. Sending
-          a message requires the visitor to self-confirm age 18+ and actively consent. This is not
-          independent age verification, and unlisted/no-index status is not a privacy barrier.
+          soulai.meuussoul.com. It is directly reachable without login or access control. The configured message flow is designed
+          to require visitor self-confirmation of age 18+ and active consent. This is not independent
+          age verification, and unlisted/no-index status is not a privacy barrier.
         </p>
         <div className="mt-8 rounded-2xl border border-white/10 bg-background/45 p-5 sm:p-6">
           <p className="font-medium text-foreground">
@@ -47,9 +47,10 @@ function SoulAiTestPage() {
           <p className="mt-3 text-sm leading-7 text-foreground/65">
             A read-only production configuration review on 2026-12-29 confirmed the separate
             preview Worker has its AI, consent, and rate-limit bindings configured, with no
-            application database or storage binding. After consent, the active conversation is
-            sent to Cloudflare Workers AI; this does not mean provider-side operational metadata
-            is zero or that the route is private. The last recorded successful consented
+            application database or storage binding. The Worker configuration indicates that a consented message is intended to be sent to
+            Cloudflare Workers AI; this configuration does not prove the end-to-end request or
+            retention behavior, and it does not mean provider-side operational metadata is zero
+            or that the route is private. The last recorded successful consented
             interactive smoke test is 2026-10-03. No fresh interactive end-to-end test was
             performed in the 2026-12-29 read-only review, so current message-flow functionality
             has not been freshly reconfirmed. Do not enter sensitive personal information. SoulAI
