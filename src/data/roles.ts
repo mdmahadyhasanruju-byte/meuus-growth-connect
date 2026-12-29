@@ -23,7 +23,7 @@ export const ROLES: Role[] = [
     description:
       "Express interest in joining meUus during the early foundation stage. Any future ownership, authority, title, or decision role requires direct review, clear agreement, and proper legal structure.",
     responsibilities: [
-      "Co-own product, growth, technology, or operations end-to-end",
+      "Take shared responsibility for product, growth, technology, or operations end-to-end",
       "Shape strategy, roadmap, and culture from day zero",
       "Help build the founding team through accountable collaboration",
       "Represent meUus to partners, investors, and early users",
@@ -33,7 +33,7 @@ export const ROLES: Role[] = [
       "Track record of shipping or running something real",
       "Honest, principled, and willing to do unglamorous work",
     ],
-    commitment: "Full ownership · Long-term",
+    commitment: "End-to-end responsibility · Long-term",
     reward: "Manual project discussion only · no guaranteed title, payment, or equity",
     symbol: "◈",
     color: "#A78BFA",
