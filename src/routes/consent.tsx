@@ -17,7 +17,7 @@ export const Route = createFileRoute("/consent")({
       {
         property: "og:description",
         content:
-          "Initial public consent boundary for understanding what is live, what is not live, and what to consider before sharing information with meUus.",
+          "Consent boundary for the meUus public foundation, browser-local Journey, and bounded authenticated app pilot.",
       },
     ],
   }),
