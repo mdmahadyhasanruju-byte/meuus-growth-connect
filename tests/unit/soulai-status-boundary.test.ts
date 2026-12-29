@@ -9,7 +9,9 @@ test("the public SoulAI status page is informational and does not expose a chat 
   expect(source).toContain("This meUus.org page is informational only");
   expect(source).toContain("does not host a chat interface or submit");
   expect(source).toContain("separate production preview");
-  expect(source).toContain("A limited SoulAI Studio preview is configured; current message-flow functionality is not freshly verified.");
+  expect(source.replace(/\s+/g, " ")).toContain(
+    "A limited SoulAI Studio preview is configured; current message-flow functionality is not freshly verified.",
+  );
   expect(source).not.toContain("preview is enabled");
   expect(source).toContain("soulai.meuussoul.com");
   expect(source).toContain("directly reachable without login or access control");
@@ -24,5 +26,5 @@ test("the public SoulAI status page is informational and does not expose a chat 
   expect(source).not.toContain("After consent, the active conversation is");
   expect(source).toContain("noindex,nofollow");
 
-  expect(source).not.toContain("href=\"https://soulai.meuussoul.com");
+  expect(source).not.toContain('href="https://soulai.meuussoul.com');
 });
