@@ -5,13 +5,10 @@ import { SectionHeading } from "@/components/site/SectionHeading";
 import {
   ArrowRight,
   Brain,
-  BriefcaseBusiness,
   CheckCircle2,
   Compass,
   GraduationCap,
-  Handshake,
   HeartHandshake,
-  Layers,
   Leaf,
   Lightbulb,
   Scale,
