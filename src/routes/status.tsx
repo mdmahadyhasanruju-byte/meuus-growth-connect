@@ -38,10 +38,10 @@ const STATUS_ITEMS = [
     body: "Journey Mode is available as a local-first, non-diagnostic first-slice prototype. It includes Knowledge Before Action, one quest, optional written reflection, and an internal checkpoint. Explicit preference confirmation and the local browser clear/restart control are completed and live verified. Journey data remains in the current browser.",
   },
   {
-    label: "Live bounded pilot",
-    icon: CheckCircle2,
-    title: "meuus.app",
-    body: "The public meuus.app production pilot has verified sign-in, Dashboard, Profile, authenticated records, Growth Paths, full-reload session restoration, and sign-out. This does not activate public AI analysis, DLAS runtime, payments, rewards, subscriptions, or automated decisions.",
+    label: "Existing production alias",
+    icon: CircleDot,
+    title: "meuus.app bounded app release",
+    body: "Vercel maps meuus.app and www.meuus.app to an older READY production deployment created 27 November 2026 (Bangladesh time). The app capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. The newest deployment candidate, created 16 December 2026 (Bangladesh time), is BLOCKED and has no production target. This website review did not rerun user flows, and exact source-to-deployment commit provenance remains unresolved. Treat these as code-recorded pilot capabilities, not fresh acceptance results.",
   },
   {
     label: "Planned",
@@ -65,7 +65,7 @@ const STATUS_ITEMS = [
 
 const BOUNDARIES = [
   "Phase One is a continuation stage, not proof that the full ecosystem is complete.",
-  "The public /status, /join, and /journey routes are live on meuus.org. The separately verified meuus.app pilot provides bounded authenticated features; neither domain proves a complete operating ecosystem or future platform services.",
+  "The public /status, /join, and /journey routes are live on meuus.org. The meuus.app domains retain aliases to an older READY production release; its app capability manifest marks a bounded set of features LIVE_PRODUCTION, but this review did not rerun those flows and the newest deployment candidate is BLOCKED. This is not evidence that the full ecosystem or future platform services are operating.",
   "Journey remains a bounded first-slice prototype even though preference confirmation and the local browser clear/restart control are completed and live verified.",
   "Internal source-of-truth and archive inventory documents exist. They preserve evidence and do not make old materials production truth.",
   "DLAS must stay non-operational in public wording until it has a governed specification, evidence standard, consent model, and implementation.",
@@ -159,13 +159,17 @@ function StatusPage() {
             Current verified boundary
           </p>
           <h2 className="mt-4 font-serif text-3xl text-foreground sm:text-4xl">
-            A bounded authenticated app pilot is live. Public AI, DLAS runtime, payments, rewards,
-            subscriptions, and automated decisions are not.
+            A bounded app release retains its production alias. Its newest deployment candidate is
+            blocked; public AI, DLAS service, payments, rewards, subscriptions, and automated
+            decisions are not verified as live.
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-foreground/65">
-            The app evidence is limited to its accepted production flow and authenticated records.
-            Broader systems remain future work. Public claims must stay specific and tied to
-            implementation, validation, review, and operational ownership.
+            The source capability manifest marks authentication, Dashboard, Profile, and
+            Journey/Growth Paths as LIVE_PRODUCTION. This website review did not rerun those user
+            flows, and the exact source-to-deployment commit match remains unresolved. The aliases
+            still point to the earlier READY release while the newest deployment candidate is
+            BLOCKED. Broader systems remain separate. Public claims must stay tied to current
+            implementation and acceptance evidence.
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <a
