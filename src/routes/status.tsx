@@ -159,10 +159,17 @@ function StatusPage() {
             Current evidence boundary
           </p>
           <h2 className="mt-4 font-serif text-3xl text-foreground sm:text-4xl">
-            The app domain retains an alias to an older READY deployment, but the features served by that release remain unverified. Public AI, DLAS service, payments, rewards, subscriptions, and automated decisions are not verified as live.
+            The app domain retains an alias to an older READY deployment, but the features served by
+            that release remain unverified. Public AI, DLAS service, payments, rewards,
+            subscriptions, and automated decisions are not verified as live.
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-foreground/65">
-            The source repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. The exact source commit for the older READY domain alias is unresolved, so the manifest cannot be attributed to that release or establish its served feature set. This website review did not rerun user flows. The newest deployment candidate is BLOCKED. Broader systems remain separate. Public claims must stay tied to current implementation and acceptance evidence.
+            The source repository capability manifest marks authentication, Dashboard, Profile, and
+            Journey/Growth Paths as LIVE_PRODUCTION. The exact source commit for the older READY
+            domain alias is unresolved, so the manifest cannot be attributed to that release or
+            establish its served feature set. This website review did not rerun user flows. The
+            newest deployment candidate is BLOCKED. Broader systems remain separate. Public claims
+            must stay tied to current implementation and acceptance evidence.
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <a
