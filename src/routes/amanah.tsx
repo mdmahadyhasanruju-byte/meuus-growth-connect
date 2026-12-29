@@ -248,7 +248,7 @@ function AmanahPage() {
             </h2>
             <p className="mt-5 text-sm leading-relaxed text-foreground/70 sm:text-base">
               `meuus.org/status` remains the current public truth checkpoint until replaced by a
-              newer approved source-of-truth. The bounded `meuus.app` release has an existing
+              newer approved source-of-truth. The `meuus.app` domain has an existing
               production alias, and its app repository capability manifest marks authentication, Dashboard,
               Profile, and Journey/Growth Paths as `LIVE_PRODUCTION`. The aliases remain on an
               earlier READY release; the newest deployment candidate is BLOCKED and has no
