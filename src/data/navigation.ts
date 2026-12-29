@@ -34,7 +34,7 @@ export const EXPLORER_NAVIGATION_GROUPS = [
     id: "app-direction",
     title: "Reflect + Act",
     links: [
-      { to: "/app", label: "meUus App", status: "Live bounded pilot · meuus.app" },
+      { to: "/app", label: "meUus App", status: "Domain alias · source provenance unresolved" },
       {
         to: "/ecosystem",
         label: "Ecosystem Vision",
