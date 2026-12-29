@@ -16,7 +16,7 @@ test("the public SoulAI status page is informational and does not expose a chat 
   expect(source).toContain("soulai.meuussoul.com");
   expect(source).toContain("directly reachable without login or access control");
   expect(source).toContain("configured message flow is designed");
-  expect(source).toContain("self-confirmation of age 18+ and active consent");
+  expect(source.replace(/\s+/g, " ")).toContain("self-confirmation of age 18+ and active consent");
   expect(source).toContain("not a privacy barrier");
   expect(source).toContain("independent age verification");
   expect(source).toContain("last recorded successful consented");
