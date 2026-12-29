@@ -9,7 +9,7 @@ test("the public SoulAI status page is informational and does not expose a chat 
   expect(source).toContain("This meUus.org page is informational only");
   expect(source).toContain("does not host a chat interface or submit");
   expect(source).toContain("separate production preview");
-  expect(source.replace(/\\s+/g, " ")).toContain(
+  expect(source.replace(/\s+/g, " ")).toContain(
     "A limited SoulAI Studio preview is configured; current message-flow functionality is not freshly verified.",
   );
   expect(source).not.toContain("preview is enabled");
