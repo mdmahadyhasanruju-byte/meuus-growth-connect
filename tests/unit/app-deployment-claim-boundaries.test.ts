@@ -14,14 +14,14 @@ test("status separates an existing app alias from current deployment acceptance"
   expect(source).toContain("LIVE_PRODUCTION");
   expect(source).toContain("BLOCKED");
   expect(source).toContain("This website review did not rerun user flows");
-  expect(source).toContain("exact source-to-deployment commit provenance remains unresolved");
+  expect(source).toContain("source commit recorded for the older READY domain alias is unresolved");
   expect(source).not.toContain(["The public meuus.app production pilot has verified", " sign-in"].join(""));
 });
 
 test("domains describe the bounded app release without treating the alias as feature proof", async () => {
   const source = await readRoute("domains");
 
-  expect(source).toContain("Existing production alias · bounded release");
+  expect(source).toContain("Existing alias · release provenance unresolved");
   expect(source).toContain("Production alias");
   expect(source).toContain("newest deployment candidate");
   expect(source).toContain("did not rerun those user flows");
@@ -33,7 +33,7 @@ test("the app gateway distinguishes manifest status from fresh acceptance eviden
 
   expect(source).toContain("MANIFEST_RECORDED_CAPABILITIES");
   expect(source).toContain("Manifest status is not the same as a fresh acceptance test.");
-  expect(source).toContain("has an existing alias to a bounded production release.");
+  expect(source).toContain("has an alias to an older READY deployment; served capabilities remain unverified.");
   expect(source).toContain("newest deployment candidate is BLOCKED");
   expect(source).not.toContain("Live bounded pilot");
   expect(source).not.toContain("The current app supports an authenticated starting point");
