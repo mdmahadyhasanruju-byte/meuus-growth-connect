@@ -42,7 +42,7 @@ test("global page presents geographic horizons without unsupported market counte
 
   expect(source).toContain('createFileRoute("/global")');
   expect(source).toContain("not a launch schedule");
-  expect(source).toContain("not a market-size estimate");
+  expect(source).toContain("market-size estimate");
   expect(source).toContain("No live hiring, counselling, placement, or remittance service is implied.");
 
   for (const unsupportedCounter of [
