@@ -11,12 +11,14 @@ test("the public homepage does not overstate authenticated app acceptance", asyn
   expect(source).toContain("This record is not fresh end-to-end acceptance");
   expect(source).toContain("persistence, session restoration, and sign-out remain unverified");
   expect(source).toContain("End-to-end flow acceptance pending");
+  expect(source).toContain("Repository capability record");
 
   for (const unsupportedClaim of [
     "Verified app sign-in",
     "Session restored",
     "Verified authenticated flow",
     "Live bounded pilot",
+    "Bounded pilot",
   ]) {
     expect(normalized).not.toContain(unsupportedClaim.toLowerCase());
   }
