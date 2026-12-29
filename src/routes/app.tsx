@@ -43,7 +43,7 @@ const MANIFEST_RECORDED_CAPABILITIES = [
 
 const STILL_BOUNDED = [
   "The whole envisioned meUus platform is not being declared complete.",
-  "The starting-point feature is separately recorded as a private, authorized-account pilot: browser-local, without database or cross-device persistence, and not independently verified.",
+  "The source repository contains a bounded Starting Point implementation; its availability on the current public alias is unverified. No database or cross-device persistence is claimed by that source.",
   "The capability manifest is a source record, not a deployment acceptance record; it does not establish which features the unresolved older alias serves.",
   "The existing domain aliases remain on an earlier READY deployment with unresolved source commit; the newest deployment candidate is BLOCKED and has no production target.",
   "No automated diagnosis, human-worth scoring, or professional judgment authority.",
@@ -60,7 +60,7 @@ function AppPage() {
         <div className="relative z-10 max-w-4xl animate-fade-up">
           <div className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-4 py-1.5 text-xs uppercase tracking-[0.3em] text-foreground/70">
             <CircleDot className="h-3 w-3 text-[var(--gold)]" />
-            Reflect + Act · Existing production alias
+            Reflect + Act · Domain alias · source unresolved
           </div>
           <h1 className="mt-6 font-serif text-5xl font-medium leading-[1.02] sm:text-7xl">
             meUus App{" "}
@@ -79,7 +79,7 @@ function AppPage() {
               href="https://www.meuus.app/"
               className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-glow-violet transition hover:scale-[1.02]"
             >
-              Open meUus App <ArrowRight className="h-4 w-4" />
+              Open meUus.app domain alias <ArrowRight className="h-4 w-4" />
             </a>
             <Link
               to="/status"
@@ -149,7 +149,7 @@ function AppPage() {
             href="https://www.meuus.app/"
             className="mt-7 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-glow-violet"
           >
-            Go to meuus.app <ArrowRight className="h-4 w-4" />
+            Open meuus.app domain alias <ArrowRight className="h-4 w-4" />
           </a>
         </div>
       </section>
