@@ -100,15 +100,14 @@ const AGREEMENT = [
 ] as const;
 
 const CURRENT_NOT_LIVE = [
-  "Complete ecosystem app",
-  "Public AI analysis or advice runtime",
-  "DLAS engine or runtime",
-  "Automated assessment or decisions",
-  "Ecosystem-wide cloud storage",
-  "Payments",
-  "Rewards",
-  "Subscriptions",
-  "Full operating service systems",
+  "The complete operating meUus ecosystem",
+  "Public AI analysis or autonomous AI authority",
+  "A public DLAS assessment or scoring service",
+  "Marketplace execution, orders, or recruitment transactions",
+  "Payments, rewards, or subscriptions",
+  "General-purpose cross-device memory or cloud archive service",
+  "Automated decisions or professional-authority functions",
+  "Nine fully operating pillar services",
 ] as const;
 
 function AmanahPage() {
@@ -248,13 +247,15 @@ function AmanahPage() {
               The full system must not be claimed before it is verified.
             </h2>
             <p className="mt-5 text-sm leading-relaxed text-foreground/70 sm:text-base">
-              The bounded authenticated `meuus.app` pilot described on `meuus.org/status`
-              has verified sign-in, Dashboard, Profile, authenticated records, Growth Paths,
-              session restoration, and sign-out. That limited pilot is not the complete ecosystem
-              app and does not establish public AI analysis, DLAS runtime, payments, rewards,
-              subscriptions, or automated decisions. `meuus.org/status` remains the current
-              public truth checkpoint until replaced by a newer approved source-of-truth. All
-              domains must keep their claims aligned with that checkpoint.
+              `meuus.org/status` remains the current public truth checkpoint until replaced by a
+              newer approved source-of-truth. The bounded `meuus.app` release has an existing
+              production alias, and its app repository capability manifest marks authentication, Dashboard,
+              Profile, and Journey/Growth Paths as `LIVE_PRODUCTION`. The aliases remain on an
+              earlier READY release; the newest deployment candidate is BLOCKED and has no
+              production target. This website review did not rerun the user flows, and exact
+              source-to-deployment commit provenance remains unresolved. This limited evidence
+              must not be confused with a complete app ecosystem, a public DLAS/AI service, or
+              other future systems. Domains must not contradict one another.
             </p>
           </div>
           <div className="rounded-3xl border-hairline bg-card/50 p-7">
