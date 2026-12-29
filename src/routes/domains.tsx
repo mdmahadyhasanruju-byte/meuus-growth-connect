@@ -65,7 +65,7 @@ const DOMAINS = [
       "The Reflect + Act domain retains aliases to an earlier READY production release. The newest deployment candidate is blocked, so current release status and feature acceptance must be read carefully.",
     points: [
       "The app destination is https://www.meuus.app/; meuus.org/app remains a truth-bounded gateway.",
-      "The app capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This website review did not rerun those user flows.",
+      "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This website review did not rerun those user flows.",
       "The aliases remain on a READY deployment created 27 November 2026 (Bangladesh time); the newest deployment candidate, created 16 December 2026 (Bangladesh time), is BLOCKED and has no production target. Exact source-to-deployment commit provenance remains unresolved.",
       "A browser-local Journey also remains available on the public UNDERSTAND surface. Public AI, a DLAS service, marketplace execution, payments, subscriptions, rewards, certifications, and automated-authority claims are not established by the app release.",
     ],
