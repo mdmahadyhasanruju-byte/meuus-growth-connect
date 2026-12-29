@@ -114,7 +114,7 @@ const DOMAINS = [
     domain: "meuus.app",
     role: "REFLECT · ACT",
     description:
-      "The application surface for personal reflection and action. Current access and capabilities are defined by its status record.",
+      "The designated application surface for reflection and action. Its current alias release provenance and feature-level acceptance remain under verification; repository capability records do not establish what the live alias serves.",
     href: "https://meuus.app",
   },
   {
