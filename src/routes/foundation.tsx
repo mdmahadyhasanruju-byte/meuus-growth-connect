@@ -30,8 +30,7 @@ export const Route = createFileRoute("/foundation")({
       { property: "og:title", content: "Foundation — meUus | Connecting Everything" },
       {
         property: "og:description",
-        content:
-          "Understand, learn, reflect, act, review, grow, and create value together.",
+        content: "Understand, learn, reflect, act, review, grow, and create value together.",
       },
     ],
   }),
@@ -48,8 +47,7 @@ const PILLARS = [
   {
     title: "Business Hub",
     icon: ShoppingBag,
-    description:
-      "Business learning, enterprise development, and practical livelihood ideas.",
+    description: "Business learning, enterprise development, and practical livelihood ideas.",
   },
   {
     title: "Unemployment Buster",
@@ -180,13 +178,13 @@ function FoundationPage() {
             Connecting <span className="italic text-gradient-violet">everything.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-foreground/70">
-            meUus is a human-development ecosystem built around a simple direction:
-            understand more clearly, learn continuously, reflect honestly, act responsibly,
-            and create value together.
+            meUus is a human-development ecosystem built around a simple direction: understand more
+            clearly, learn continuously, reflect honestly, act responsibly, and create value
+            together.
           </p>
           <p className="mx-auto mt-4 max-w-2xl text-sm text-foreground/55">
-            One connected vision does not mean every idea is already a live service. Each
-            project, page, and capability must remain clear about its actual status.
+            One connected vision does not mean every idea is already a live service. Each project,
+            page, and capability must remain clear about its actual status.
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
             <Link
@@ -322,12 +320,15 @@ function FoundationPage() {
             Trust is built by staying within the evidence.
           </h2>
           <p className="mt-5 max-w-3xl leading-relaxed text-foreground/70">
-            The ecosystem must respect human agency, privacy, consent, qualified expertise,
-            and the difference between an idea, a prototype, a pilot, and a verified service.
+            The ecosystem must respect human agency, privacy, consent, qualified expertise, and the
+            difference between an idea, a prototype, a pilot, and a verified service.
           </p>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2">
             {GUARDRAILS.map((item) => (
-              <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-foreground/75">
+              <li
+                key={item}
+                className="flex items-start gap-3 text-sm leading-relaxed text-foreground/75"
+              >
                 <CheckCircle2 className="mt-0.5 h-4 w-4 flex-none text-[var(--gold)]/80" />
                 {item}
               </li>
@@ -356,8 +357,8 @@ function FoundationPage() {
             Understand. Learn. Reflect. Act. Grow. Help one another.
           </p>
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-foreground/60">
-            meUus is a direction we build responsibly, together. The current status page
-            remains the reference for what is available today.
+            meUus is a direction we build responsibly, together. The current status page remains the
+            reference for what is available today.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link
