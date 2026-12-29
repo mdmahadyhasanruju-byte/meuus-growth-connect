@@ -201,9 +201,9 @@ export const PILLARS: Pillar[] = [
     num: "09",
     name: "aLive Bangladesh",
     tagline: "Bringing Bangladesh alive — one opportunity at a time",
-    short: "Proposed local-economy learning and evidence direction.",
+    short: "Preserved coordinator prototype; broader local-economy and district-service directions remain unverified.",
     description:
-      "A proposed direction for future local-economy learning, district-outreach research, transparent progress notes, and cross-pillar evidence. It is not a live public-impact dashboard or operating district program yet.",
+      "A narrow, evidence-linked coordinator prototype is preserved in a separate repository. Its recorded demo used synthetic fixtures and text-only browser checks; current production availability and real-world field validation are not verified. This pillar is not a national service, government platform, public-impact dashboard, or operating district programme. The wider direction remains local-economy learning, district-outreach research, transparent evidence, and cross-pillar coordination after separate review.",
     philosophy: "Bangladesh is not a problem to be solved. It is a country to be unlocked.",
     services: [
       "Future district-outreach research",
