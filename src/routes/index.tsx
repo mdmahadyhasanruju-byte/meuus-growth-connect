@@ -166,7 +166,8 @@ function ProductPreview() {
             </div>
             <div className="mt-24 hidden rounded-2xl border border-slate-950/8 bg-white p-3 sm:block">
               <div className="flex items-center gap-2 text-[0.68rem] font-semibold text-slate-700">
-                <LockKeyhole className="h-3.5 w-3.5 text-[#19a974]" /> Session restoration not freshly verified
+                <LockKeyhole className="h-3.5 w-3.5 text-[#19a974]" /> Session restoration not
+                freshly verified
               </div>
               <p className="mt-1.5 text-[0.62rem] leading-4 text-slate-500">
                 This flow still needs end-to-end verification.
@@ -233,8 +234,12 @@ function ProductPreview() {
           <CheckCircle2 className="h-5 w-5" />
         </span>
         <span>
-          <span className="block text-xs font-bold text-slate-900">Repository capability record</span>
-          <span className="block text-[0.65rem] text-slate-500">End-to-end flow acceptance pending</span>
+          <span className="block text-xs font-bold text-slate-900">
+            Repository capability record
+          </span>
+          <span className="block text-[0.65rem] text-slate-500">
+            End-to-end flow acceptance pending
+          </span>
         </span>
       </div>
     </div>
@@ -413,7 +418,8 @@ function HomePage() {
           <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
             <p className="max-w-3xl text-sm leading-6 text-white/65">
               The app capability manifest records several features as LIVE_PRODUCTION, but it is not
-              fresh end-to-end acceptance. Journey is browser-local; neither proves a complete ecosystem.
+              fresh end-to-end acceptance. Journey is browser-local; neither proves a complete
+              ecosystem.
             </p>
             <Link
               to="/status"
@@ -467,7 +473,9 @@ function HomePage() {
               </span>
               <div>
                 <p className="text-sm font-bold text-slate-950">Current public boundaries</p>
-                <p className="mt-1 text-xs text-slate-500">Updated against available repository evidence</p>
+                <p className="mt-1 text-xs text-slate-500">
+                  Updated against available repository evidence
+                </p>
               </div>
             </div>
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
@@ -540,8 +548,8 @@ function HomePage() {
             You do not need the whole answer to choose one honest next step.
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-600">
-            Review the recorded app capabilities, explore the public learning foundation, or
-            verify the exact current state before continuing.
+            Review the recorded app capabilities, explore the public learning foundation, or verify
+            the exact current state before continuing.
           </p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <a
