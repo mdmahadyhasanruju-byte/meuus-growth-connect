@@ -29,53 +29,72 @@ const HORIZONS = [
     label: "Starting context",
     flag: "🇧🇩",
     name: "Bangladesh",
-    body:
-      "The starting context for meUus: understand local needs, learn with communities, and build evidence responsibly. This does not imply national coverage or a nationwide operating service.",
+    body: "The starting context for meUus: understand local needs, learn with communities, and build evidence responsibly. This does not imply national coverage or a nationwide operating service.",
     status: "Initial context",
   },
   {
     label: "Possible future context",
     flag: "🌐",
     name: "Bangladeshi diaspora",
-    body:
-      "A possible future context for culturally relevant learning and trusted information for workers and families. No live hiring, counselling, placement, or remittance service is implied.",
+    body: "A possible future context for culturally relevant learning and trusted information for workers and families. No live hiring, counselling, placement, or remittance service is implied.",
     status: "Future possibility",
   },
   {
     label: "Long-term possibility",
     flag: "🇮🇳 🇵🇰 🇳🇵",
     name: "South Asia",
-    body:
-      "A region with diverse languages, laws, cultures, and local realities. Any future work would require country-specific research, partnerships, safeguards, and evidence.",
+    body: "A region with diverse languages, laws, cultures, and local realities. Any future work would require country-specific research, partnerships, safeguards, and evidence.",
     status: "Not a rollout commitment",
   },
   {
     label: "Long-term possibility",
     flag: "🌏",
     name: "Other regions",
-    body:
-      "Future exploration beyond the initial context would depend on demonstrated value, local leadership, legal review, accessibility, and sustainable operations.",
+    body: "Future exploration beyond the initial context would depend on demonstrated value, local leadership, legal review, accessibility, and sustainable operations.",
     status: "Not currently operating",
   },
   {
     label: "Guiding aspiration",
     flag: "✺",
     name: "Every person, everywhere",
-    body:
-      "A universal principle of dignity and opportunity: geography should not determine whose needs are understood or whose potential is respected.",
+    body: "A universal principle of dignity and opportunity: geography should not determine whose needs are understood or whose potential is respected.",
     status: "Vision, not a market claim",
   },
 ];
 
 const PRINCIPLES = [
-  ["Language access", "Language support must be verified for each page and product. A language listed in a vision is not proof of complete translation or service availability."],
-  ["Work and livelihood", "Future learning and opportunity pathways require employer verification, legal review, safeguarding, and evidence. No job or placement guarantee is made."],
-  ["Money and payments", "A future remittance or payment idea is not a live financial service. Availability, licensing, partners, and consumer protections would need independent verification."],
-  ["Development reflection", "DLAS is a developmental concept, not diagnosis, ranking, or a measure of human worth. Any use requires consent, validation, and human oversight."],
-  ["Low-bandwidth access", "Accessible, low-bandwidth design is a priority to test. It is not a performance guarantee until measured on real devices and networks."],
-  ["Family and community", "Future resources may connect people with reviewed information and learning. They must not be represented as live counselling, clinical care, or official support services."],
-  ["Local context", "District-level knowledge and community participation require transparent sourcing and consent. No local endorsement or representation is implied without evidence."],
-  ["Faith and worldview", "People's beliefs deserve respect. Religious material must be attributed carefully and must not be presented as a substitute for qualified religious scholarship."],
+  [
+    "Language access",
+    "Language support must be verified for each page and product. A language listed in a vision is not proof of complete translation or service availability.",
+  ],
+  [
+    "Work and livelihood",
+    "Future learning and opportunity pathways require employer verification, legal review, safeguarding, and evidence. No job or placement guarantee is made.",
+  ],
+  [
+    "Money and payments",
+    "A future remittance or payment idea is not a live financial service. Availability, licensing, partners, and consumer protections would need independent verification.",
+  ],
+  [
+    "Development reflection",
+    "DLAS is a developmental concept, not diagnosis, ranking, or a measure of human worth. Any use requires consent, validation, and human oversight.",
+  ],
+  [
+    "Low-bandwidth access",
+    "Accessible, low-bandwidth design is a priority to test. It is not a performance guarantee until measured on real devices and networks.",
+  ],
+  [
+    "Family and community",
+    "Future resources may connect people with reviewed information and learning. They must not be represented as live counselling, clinical care, or official support services.",
+  ],
+  [
+    "Local context",
+    "District-level knowledge and community participation require transparent sourcing and consent. No local endorsement or representation is implied without evidence.",
+  ],
+  [
+    "Faith and worldview",
+    "People's beliefs deserve respect. Religious material must be attributed carefully and must not be presented as a substitute for qualified religious scholarship.",
+  ],
 ];
 
 const BELIEFS = [
@@ -142,7 +161,9 @@ function GlobalPage() {
                 key={horizon.name}
                 className="grid items-start gap-5 rounded-3xl border-hairline bg-card/40 p-7 md:grid-cols-[auto_1fr_auto]"
               >
-                <div className="text-4xl" aria-hidden="true">{horizon.flag}</div>
+                <div className="text-4xl" aria-hidden="true">
+                  {horizon.flag}
+                </div>
                 <div>
                   <div className="text-xs uppercase tracking-[0.25em] text-[var(--gold)]/85">
                     {horizon.label}
@@ -208,8 +229,8 @@ function GlobalPage() {
             "Local first. Global by consequence. Human dignity at every step."
           </p>
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-foreground/60">
-            The vision can be broad while the public claims remain precise. Check the current
-            status before treating any future concept as an available service.
+            The vision can be broad while the public claims remain precise. Check the current status
+            before treating any future concept as an available service.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link

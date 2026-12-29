@@ -9,17 +9,24 @@ test("aLive Bangladesh separates a preserved prototype from an operating public 
 
   expect(aLive).toContain("narrow, evidence-linked coordinator prototype");
   expect(aLive).toContain("synthetic fixtures and text-only browser checks");
-  expect(aLive).toContain("current production availability and real-world field validation are not verified");
+  expect(aLive).toContain(
+    "current production availability and real-world field validation are not verified",
+  );
   expect(aLive).toContain("not a national service, government platform, public-impact dashboard");
 });
 
 test("aLive pillar links only to preserved source and historical synthetic evidence", async () => {
   const routePath = fileURLToPath(new URL("../../src/routes/pillars.$slug.tsx", import.meta.url));
   const source = await readFile(routePath, "utf8");
-  const aLiveBlock = source.slice(source.indexOf('p.slug === "alive-bangladesh"'), source.indexOf("{/* SERVICES */}"));
+  const aLiveBlock = source.slice(
+    source.indexOf('p.slug === "alive-bangladesh"'),
+    source.indexOf("{/* SERVICES */}"),
+  );
 
   expect(aLiveBlock).toContain("Preserved prototype record");
-  expect(aLiveBlock).toContain("A bounded prototype exists; a live public service is not verified.");
+  expect(aLiveBlock).toContain(
+    "A bounded prototype exists; a live public service is not verified.",
+  );
   expect(aLiveBlock).toContain("Inspect preserved prototype source");
   expect(aLiveBlock).toContain("docs/TEST_EVIDENCE.md");
   expect(aLiveBlock).toContain("docs/LIVE_E2E_TEST.md");

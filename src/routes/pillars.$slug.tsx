@@ -109,8 +109,8 @@ function PillarPage() {
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/70">
               The separate aLive Bangladesh repository preserves coordinator source code and
               historical synthetic demo records. Those records do not establish current production
-              availability, real-world field validation, national coverage, government authority,
-              or an operating district programme.
+              availability, real-world field validation, national coverage, government authority, or
+              an operating district programme.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <a

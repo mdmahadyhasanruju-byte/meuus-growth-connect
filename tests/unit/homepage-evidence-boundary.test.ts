@@ -7,7 +7,9 @@ test("the public homepage does not overstate authenticated app acceptance", asyn
   const source = await readFile(sourcePath, "utf8");
   const normalized = source.toLowerCase();
 
-  expect(source).toContain("The repository capability manifest records authentication, Dashboard, Profile, and Growth Paths as LIVE_PRODUCTION.");
+  expect(source).toContain(
+    "The repository capability manifest records authentication, Dashboard, Profile, and Growth Paths as LIVE_PRODUCTION.",
+  );
   expect(source).toContain("This record is not fresh end-to-end acceptance");
   expect(source).toContain("persistence, session restoration, and sign-out remain unverified");
   expect(source).toContain("End-to-end flow acceptance pending");
@@ -28,5 +30,7 @@ test("the homepage does not equate the capability manifest with the currently al
   const sourcePath = fileURLToPath(new URL("../../src/routes/index.tsx", import.meta.url));
   const source = await readFile(sourcePath, "utf8");
 
-  expect(source).toContain("does not establish which capabilities the currently aliased deployment serves");
+  expect(source).toContain(
+    "does not establish which capabilities the currently aliased deployment serves",
+  );
 });
