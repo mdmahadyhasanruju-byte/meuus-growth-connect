@@ -21,3 +21,10 @@ test("the public homepage does not overstate authenticated app acceptance", asyn
     expect(normalized).not.toContain(unsupportedClaim.toLowerCase());
   }
 });
+
+test("the homepage does not equate the capability manifest with the currently aliased deployment", async () => {
+  const sourcePath = fileURLToPath(new URL("../../src/routes/index.tsx", import.meta.url));
+  const source = await readFile(sourcePath, "utf8");
+
+  expect(source).toContain("does not establish which capabilities the currently aliased deployment serves");
+});
