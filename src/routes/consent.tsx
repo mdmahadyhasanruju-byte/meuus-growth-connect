@@ -11,7 +11,7 @@ export const Route = createFileRoute("/consent")({
       {
         name: "description",
         content:
-          "Consent boundary for the meUus public foundation, browser-local Journey, and bounded app release.",
+          "Consent boundary for the meUus public foundation, browser-local Journey, and meUus.app domain alias.",
       },
       { property: "og:title", content: "Consent — meUus" },
       {
