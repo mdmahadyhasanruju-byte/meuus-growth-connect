@@ -41,7 +41,7 @@ test("the app gateway distinguishes manifest status from fresh acceptance eviden
 
 test("Amanah lists broader systems as not live without denying the bounded app release", async () => {
   const source = await readRoute("amanah");
-  const notLiveBlock = source.match(/const CURRENT_NOT_LIVE = \[([\\s\\S]*?)\] as const;/)?.[1] ?? "";
+  const notLiveBlock = source.match(/const CURRENT_NOT_LIVE = \[([\s\S]*?)\] as const;/)?.[1] ?? "";
 
   expect(source).toContain("The bounded `meuus.app` release has an existing");
   expect(source).toContain("LIVE_PRODUCTION");
