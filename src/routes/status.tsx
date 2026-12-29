@@ -65,7 +65,7 @@ const STATUS_ITEMS = [
 
 const BOUNDARIES = [
   "Phase One is a continuation stage, not proof that the full ecosystem is complete.",
-  "The public /status, /join, and /journey routes are live on meuus.org. The meuus.app domains retain aliases to an older READY production release; its app capability manifest marks a bounded set of features LIVE_PRODUCTION, but this review did not rerun those flows and the newest deployment candidate is BLOCKED. This is not evidence that the full ecosystem or future platform services are operating.",
+  "The public /status, /join, and /journey routes are live on meuus.org. The meuus.app domains retain aliases to an older READY production release, but its source commit is unresolved. The app repository capability manifest does not establish which features that alias serves; this review did not rerun user flows, and the newest deployment candidate is BLOCKED. This is not evidence that the full ecosystem or future platform services are operating.",
   "Journey remains a bounded first-slice prototype even though preference confirmation and the local browser clear/restart control are completed and live verified.",
   "Internal source-of-truth and archive inventory documents exist. They preserve evidence and do not make old materials production truth.",
   "DLAS must stay non-operational in public wording until it has a governed specification, evidence standard, consent model, and implementation.",
