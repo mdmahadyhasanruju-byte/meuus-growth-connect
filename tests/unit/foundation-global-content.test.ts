@@ -16,6 +16,9 @@ test("foundation page explains the connected ecosystem without stale execution i
   expect(source).toContain("meuus.org");
   expect(source).toContain("meuussoul.com");
   expect(source).toContain("meuus.app");
+  expect(source).toContain("The designated application surface for reflection and action.");
+  expect(source).toContain("current alias release provenance and feature-level acceptance remain under verification");
+  expect(source).toContain("repository capability records do not establish what the live alias serves");
   expect(source).toContain("rujbel.org");
 
   for (const layer of [
