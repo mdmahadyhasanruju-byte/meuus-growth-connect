@@ -1,0 +1,39 @@
+import { expect, test } from "bun:test";
+import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+
+async function readRoute(route: string) {
+  const sourcePath = fileURLToPath(new URL(`../../src/routes/${route}.tsx`, import.meta.url));
+  return readFile(sourcePath, "utf8");
+}
+
+test("domain guide distinguishes manifest status, deployment alias, and fresh acceptance", async () => {
+  const source = await readRoute("domains");
+
+  expect(source).toContain("Existing production alias · bounded release");
+  expect(source).toContain("LIVE_PRODUCTION");
+  expect(source).toContain("newest deployment candidate");
+  expect(source).toContain("did not rerun those user flows");
+  expect(source).not.toContain("Live bounded pilot");
+});
+
+test("privacy notice identifies manifest limits and missing technical disclosures", async () => {
+  const source = await readRoute("privacy");
+
+  expect(source).toContain("capability manifest marks authentication, Dashboard");
+  expect(source).toContain("LIVE_PRODUCTION");
+  expect(source).toContain("does not establish authenticated-record persistence");
+  expect(source).toContain("does not yet document every pilot data flow");
+  expect(source).toContain("Do not submit sensitive personal information");
+  expect(source).not.toContain("authenticated records, and Growth Paths");
+});
+
+test("consent page does not present manifest status as fresh acceptance", async () => {
+  const source = await readRoute("consent");
+
+  expect(source).toContain("capability manifest marks authentication, Dashboard");
+  expect(source).toContain("not fresh end-to-end acceptance");
+  expect(source).toContain("DLAS service");
+  expect(source).toContain("Do not submit sensitive personal information through a feature");
+  expect(source).not.toContain("A bounded authenticated app pilot is live");
+});
