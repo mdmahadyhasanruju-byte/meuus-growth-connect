@@ -43,7 +43,7 @@ test("Amanah lists broader systems as not live without denying the bounded app r
   const source = await readRoute("amanah");
   const notLiveBlock = source.match(/const CURRENT_NOT_LIVE = \[([\s\S]*?)\] as const;/)?.[1] ?? "";
 
-  expect(source).toContain("The bounded `meuus.app` release has an existing");
+  expect(source).toContain("The `meuus.app` domain has an existing");
   expect(source).toContain("LIVE_PRODUCTION");
   expect(source).toContain("newest deployment candidate is BLOCKED");
   expect(notLiveBlock).toContain("The complete operating meUus ecosystem");
