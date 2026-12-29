@@ -32,6 +32,9 @@ test("foundation page explains the connected ecosystem without stale execution i
     expect(source).toContain(pillar);
   }
 
+  expect(source).toContain("Check current status");
+  expect(source).not.toContain("Countdown");
+  expect(source).not.toContain("21 July 2026");
   expect(source).not.toContain("NEXT_SEVEN");
   expect(source).not.toContain("Before Founding");
   expect(source).not.toContain("family property");
