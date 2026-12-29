@@ -53,6 +53,7 @@ test("consent metadata uses the bounded app release wording", async () => {
 test("privacy and consent explain the manual join email handoff", async () => {
   const privacy = await readRoute("privacy");
   const consent = await readRoute("consent");
+  const join = await readRoute("join");
 
   for (const source of [privacy, consent]) {
     expect(source).toContain("/join");
@@ -60,5 +61,11 @@ test("privacy and consent explain the manual join email handoff", async () => {
     expect(source).toContain("optional phone");
     expect(source).toMatch(/does not submit|not submitted/);
     expect(source).toContain("unless the visitor");
+  }
+
+  expect(join).toContain("No backend is wired yet");
+  expect(join).toContain("window.location.href = `mailto:hello@meuus.org");
+  for (const field of ['name="name"', 'name="email"', 'name="phone"', 'name="message"']) {
+    expect(join).toContain(field);
   }
 });
