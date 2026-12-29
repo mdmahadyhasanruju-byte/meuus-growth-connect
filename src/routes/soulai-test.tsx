@@ -31,7 +31,7 @@ function SoulAiTestPage() {
           SoulAI · Preview Status
         </p>
         <h1 className="mt-4 font-serif text-4xl text-foreground sm:text-5xl">
-          A limited SoulAI Studio preview is enabled; general public AI is not.
+          A limited SoulAI Studio preview is configured; current message-flow functionality is not freshly verified.
         </h1>
         <p className="mt-6 text-base leading-8 text-foreground/75">
           A separate production preview is configured on an unlisted, no-index subdomain at
