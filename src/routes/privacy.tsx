@@ -11,13 +11,13 @@ export const Route = createFileRoute("/privacy")({
       {
         name: "description",
         content:
-          "Privacy information for the meUus public foundation, browser-local Journey, and the evidence limits of the bounded app release.",
+          "Privacy information for the meUus public foundation, browser-local Journey, and the meUus.app domain alias, whose served capabilities remain unverified.",
       },
       { property: "og:title", content: "Privacy — meUus" },
       {
         property: "og:description",
         content:
-          "Privacy information for the meUus public foundation, browser-local Journey, and bounded app release.",
+          "Privacy information for the meUus public foundation, browser-local Journey, and the meUus.app domain alias, whose served capabilities remain unverified.",
       },
     ],
   }),
@@ -67,7 +67,7 @@ function PrivacyPage() {
           <SectionHeading
             eyebrow="Current truth"
             title="Use current meUus surfaces with care."
-            subtitle="The public foundation, browser-local Journey, and bounded app release are distinct. The app capability manifest records a bounded set of LIVE_PRODUCTION features, but this initial notice is not a complete technical privacy notice for every pilot data flow."
+            subtitle="The public foundation, browser-local Journey, and meUus.app domain alias are distinct. The alias's served capabilities remain unverified. The app repository manifest records a bounded set of LIVE_PRODUCTION features, but this initial notice is not a complete technical privacy notice for every pilot data flow."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {PRIVACY_POINTS.map((point) => (
