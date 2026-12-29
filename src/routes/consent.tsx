@@ -27,7 +27,7 @@ export const Route = createFileRoute("/consent")({
 const CONSENT_POINTS = [
   "Consent means understanding what is live, what is not live, and what happens before sharing information.",
   "Current public Journey is browser-local.",
-  "Current public forms and interest routes are manual review only.",
+  "The `/join` interest form prepares a draft email to hello@meuus.org using the name, email, optional phone, and message entered by the visitor. It is not submitted to a meUus backend; nothing is received unless the visitor sends the email. Email-provider and recipient-mailbox handling are outside the verified details on this page.",
   "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This is a source status, not fresh end-to-end acceptance and does not establish which capabilities the currently aliased release serves; that release's source provenance is unresolved. Authenticated-record persistence, session restoration, and sign-out were not re-tested in this review. Public AI analysis, DLAS service, payments, subscriptions, rewards, and broader autonomous features are not established as live.",
   "Users can pause, leave, or avoid submitting information.",
   "For minors, guardians or parents should be involved before sharing information.",
