@@ -23,3 +23,16 @@ test("app source manifest is not presented as proof of features on the older pub
   expect(app).toContain("served capabilities remain unverified");
   expect(domains).toContain("does not establish which features that alias serves");
 });
+
+test("shared navigation and app gateway do not label the unresolved alias as a live pilot", async () => {
+  const navigationPath = fileURLToPath(new URL("../../src/data/navigation.ts", import.meta.url));
+  const app = await readRoute("app");
+  const navigation = await readFile(navigationPath, "utf8");
+
+  expect(navigation).toContain("Domain alias · source provenance unresolved");
+  expect(navigation).not.toContain("Live bounded pilot · meuus.app");
+  expect(app).toContain("Reflect + Act · Domain alias · source unresolved");
+  expect(app).toContain("availability on the current public alias is unverified");
+  expect(app).not.toContain("Live bounded pilot");
+  expect(app).not.toContain("private, authorized-account pilot");
+});
