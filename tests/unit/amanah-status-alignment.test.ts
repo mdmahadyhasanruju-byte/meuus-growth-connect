@@ -13,12 +13,7 @@ test("Amanah reports manifest-recorded app capabilities without claiming fresh a
   expect(source).toContain("source-to-deployment commit provenance remains unresolved");
   expect(source).not.toContain("session restoration, and sign-out");
 
-  for (const staleBlanketClaim of [
-    '"Full app"',
-    '"Backend"',
-    '"Accounts"',
-    '"Dashboards"',
-  ]) {
+  for (const staleBlanketClaim of ['"Full app"', '"Backend"', '"Accounts"', '"Dashboards"']) {
     expect(source).not.toContain(staleBlanketClaim);
   }
 });

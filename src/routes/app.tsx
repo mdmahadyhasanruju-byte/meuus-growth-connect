@@ -16,7 +16,8 @@ export const Route = createFileRoute("/app")({
       { property: "og:title", content: "meUus App — Reflect + Act" },
       {
         property: "og:description",
-        content: "An alias to an older READY deployment, with served capabilities and source provenance still under verification.",
+        content:
+          "An alias to an older READY deployment, with served capabilities and source provenance still under verification.",
       },
     ],
   }),
@@ -64,7 +65,9 @@ function AppPage() {
           </div>
           <h1 className="mt-6 font-serif text-5xl font-medium leading-[1.02] sm:text-7xl">
             meUus App{" "}
-            <span className="italic text-gradient-violet">has an alias to an older READY deployment; served capabilities remain unverified.</span>
+            <span className="italic text-gradient-violet">
+              has an alias to an older READY deployment; served capabilities remain unverified.
+            </span>
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-foreground/70">
             The app repository capability manifest records authentication, Dashboard, Profile, and
@@ -142,8 +145,8 @@ function AppPage() {
             Continue to the designated Reflect + Act destination.
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-foreground/68">
-            UNDERSTAND explains the ecosystem. LEARN lives on meUusSoul. The REFLECT + ACT destination
-            remains under release-lineage and feature-acceptance verification.
+            UNDERSTAND explains the ecosystem. LEARN lives on meUusSoul. The REFLECT + ACT
+            destination remains under release-lineage and feature-acceptance verification.
           </p>
           <a
             href="https://www.meuus.app/"

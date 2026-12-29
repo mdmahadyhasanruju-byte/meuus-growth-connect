@@ -99,8 +99,8 @@ function ConsentPage() {
               Do not share sensitive personal data without a clear explanation.
             </h2>
             <p className="mt-5 leading-relaxed text-foreground/70">
-              Do not submit sensitive personal information through a feature unless its
-              applicable notice clearly explains these points first.
+              Do not submit sensitive personal information through a feature unless its applicable
+              notice clearly explains these points first.
             </p>
           </div>
           <div className="rounded-3xl border-hairline bg-card/45 p-7">

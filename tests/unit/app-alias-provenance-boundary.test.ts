@@ -18,7 +18,9 @@ test("app source manifest is not presented as proof of features on the older pub
     expect(source).toContain("unresolved");
   }
 
-  expect(status).toContain("manifest does not establish which capabilities that currently aliased release serves");
+  expect(status).toContain(
+    "manifest does not establish which capabilities that currently aliased release serves",
+  );
   expect(app).toContain("this manifest does not establish which features that");
   expect(app).toContain("served capabilities remain unverified");
   expect(domains).toContain("does not establish which features that alias serves");
