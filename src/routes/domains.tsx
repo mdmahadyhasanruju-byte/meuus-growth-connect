@@ -152,9 +152,10 @@ function DomainsPage() {
               Current boundary
             </div>
             <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-foreground/72 sm:text-lg">
-              This page explains the intended roles of the public meUus domains. It does not mean
-              every feature, app, knowledge hub, AI system, DLAS service, account, dashboard, or
-              backend workflow is already live.
+              This page explains the intended roles of the public meUus domains. A bounded
+              authenticated meUus.app pilot is live, but that does not mean every feature, AI
+              system, DLAS service, marketplace, payment, subscription, reward, or wider backend
+              workflow is already live.
             </p>
           </div>
         </div>
