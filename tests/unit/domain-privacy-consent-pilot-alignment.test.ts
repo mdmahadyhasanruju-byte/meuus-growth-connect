@@ -7,33 +7,33 @@ async function readRoute(route: string) {
   return readFile(sourcePath, "utf8");
 }
 
-test("domain guide distinguishes the bounded app pilot from the wider ecosystem", async () => {
+test("domain guide distinguishes manifest status, deployment alias, and fresh acceptance", async () => {
   const source = await readRoute("domains");
 
-  expect(source).toContain("Live bounded pilot");
-  expect(source).toContain("A bounded");
-  expect(source).toContain("meUus.app pilot is live");
-  expect(source).toContain("not mean every feature");
-  expect(source).not.toContain("every feature, app, knowledge hub, AI system, DLAS service, account, dashboard, or");
+  expect(source).toContain("Existing production alias · bounded release");
+  expect(source).toContain("LIVE_PRODUCTION");
+  expect(source).toContain("newest deployment candidate");
+  expect(source).toContain("did not rerun those user flows");
+  expect(source).not.toContain("Live bounded pilot");
 });
 
-test("privacy notice identifies the pilot and states its own documentation limits", async () => {
+test("privacy notice identifies manifest limits and missing technical disclosures", async () => {
   const source = await readRoute("privacy");
 
-  expect(source).toContain("bounded authenticated app pilot");
-  expect(source).toContain("authenticated records");
+  expect(source).toContain("capability manifest marks authentication, Dashboard");
+  expect(source).toContain("LIVE_PRODUCTION");
+  expect(source).toContain("does not establish authenticated-record persistence");
   expect(source).toContain("does not yet document every pilot data flow");
   expect(source).toContain("Do not submit sensitive personal information");
-  expect(source).not.toContain("does not currently provide live AI analysis, full DLAS services, accounts, dashboards");
-  expect(source).not.toContain("Future app, DLAS, AI, and account features");
+  expect(source).not.toContain("authenticated records, and Growth Paths");
 });
 
-test("consent page distinguishes live pilot flows from future services", async () => {
+test("consent page does not present manifest status as fresh acceptance", async () => {
   const source = await readRoute("consent");
 
-  expect(source).toContain("A bounded authenticated app pilot is live");
-  expect(source).toContain("authenticated-record flows");
+  expect(source).toContain("capability manifest marks authentication, Dashboard");
+  expect(source).toContain("not fresh end-to-end acceptance");
   expect(source).toContain("full DLAS");
   expect(source).toContain("Do not submit sensitive personal information through a feature");
-  expect(source).not.toContain("AI, DLAS, app, account, and cloud features are not fully live");
+  expect(source).not.toContain("A bounded authenticated app pilot is live");
 });
