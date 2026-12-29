@@ -48,3 +48,17 @@ test("consent metadata uses the bounded app release wording", async () => {
   expect(source).toContain("bounded app release.");
   expect(source).not.toContain("bounded authenticated app pilot.");
 });
+
+
+test("privacy and consent explain the manual join email handoff", async () => {
+  const privacy = await readRoute("privacy");
+  const consent = await readRoute("consent");
+
+  for (const source of [privacy, consent]) {
+    expect(source).toContain("/join");
+    expect(source).toContain("hello@meuus.org");
+    expect(source).toContain("optional phone");
+    expect(source).toContain("does not submit");
+    expect(source).toContain("unless the visitor");
+  }
+});
