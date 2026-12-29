@@ -11,12 +11,12 @@ export const Route = createFileRoute("/app")({
       {
         name: "description",
         content:
-          "The meUus App domain retains an alias to an earlier READY release. The app repository capability manifest marks a bounded set of features LIVE_PRODUCTION, while the newest deployment candidate is BLOCKED and this website review has not rerun the user flows.",
+          "The meUus App domain retains an alias to an older READY deployment. The source commit for that alias is unresolved, so the app repository capability manifest does not establish which features the public release serves. The newest deployment candidate is BLOCKED, and this website review has not rerun user flows.",
       },
       { property: "og:title", content: "meUus App — Reflect + Act" },
       {
         property: "og:description",
-        content: "An existing production alias for a bounded app release, with current deployment and acceptance limits stated openly.",
+        content: "An alias to an older READY deployment, with served capabilities and source provenance still under verification.",
       },
     ],
   }),
@@ -26,17 +26,17 @@ export const Route = createFileRoute("/app")({
 const MANIFEST_RECORDED_CAPABILITIES = [
   {
     title: "Authentication",
-    body: "The app repository capability manifest records authentication as LIVE_PRODUCTION. This public website review did not rerun sign-in, account creation, session restoration, or sign-out.",
+    body: "The current app repository capability manifest records authentication as LIVE_PRODUCTION. The source commit for the older READY domain alias is unresolved, so this record does not prove authentication works on the public alias. This review did not rerun sign-in, account creation, session restoration, or sign-out.",
     icon: ShieldCheck,
   },
   {
     title: "Dashboard and Profile",
-    body: "The app repository capability manifest records Dashboard and Profile as LIVE_PRODUCTION. Their current end-to-end behaviour was not independently re-tested in this website review.",
+    body: "The current app repository capability manifest records Dashboard and Profile as LIVE_PRODUCTION. The source commit for the older READY domain alias is unresolved, so this record does not prove those features are served by the public alias. Their current end-to-end behaviour was not re-tested in this website review.",
     icon: UserRound,
   },
   {
     title: "Journey and Growth Paths",
-    body: "The app repository capability manifest records Journey/Growth Paths as LIVE_PRODUCTION. That source status does not establish that broader DLAS, AI, marketplace, or automation services are live.",
+    body: "The current app repository capability manifest records Journey/Growth Paths as LIVE_PRODUCTION. The source commit for the older READY domain alias is unresolved, so this record does not prove those features are served by the public alias. It does not establish that broader DLAS, AI, marketplace, or automation services are live.",
     icon: Map,
   },
 ] as const;
@@ -44,8 +44,8 @@ const MANIFEST_RECORDED_CAPABILITIES = [
 const STILL_BOUNDED = [
   "The whole envisioned meUus platform is not being declared complete.",
   "The starting-point feature is separately recorded as a private, authorized-account pilot: browser-local, without database or cross-device persistence, and not independently verified.",
-  "The capability manifest is a source record, not a substitute for a fresh end-to-end acceptance test.",
-  "The existing domain aliases remain on an earlier READY release; the newest deployment candidate is BLOCKED and has no production target.",
+  "The capability manifest is a source record, not a deployment acceptance record; it does not establish which features the unresolved older alias serves.",
+  "The existing domain aliases remain on an earlier READY deployment with unresolved source commit; the newest deployment candidate is BLOCKED and has no production target.",
   "No automated diagnosis, human-worth scoring, or professional judgment authority.",
   "No claim that a public DLAS assessment service or public AI analysis runtime is live.",
   "No claim that marketplace execution, payments, rewards, subscriptions, or certifications are fully live.",
@@ -64,15 +64,15 @@ function AppPage() {
           </div>
           <h1 className="mt-6 font-serif text-5xl font-medium leading-[1.02] sm:text-7xl">
             meUus App{" "}
-            <span className="italic text-gradient-violet">has an existing alias to a bounded production release.</span>
+            <span className="italic text-gradient-violet">has an alias to an older READY deployment; served capabilities remain unverified.</span>
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-foreground/70">
-            The app repository capability manifest marks authentication, Dashboard, Profile, and
-            Journey/Growth Paths as LIVE_PRODUCTION. The domain aliases still point to an earlier
-            READY release, while the newest deployment candidate is BLOCKED and has no production
-            target. This page review did not rerun user flows, and exact source-to-deployment
-            commit provenance remains unresolved. The wider Intelligence OS, public AI, DLAS,
-            marketplace, and payments remain separate from this bounded release.
+            The app repository capability manifest records authentication, Dashboard, Profile, and
+            Journey/Growth Paths as LIVE_PRODUCTION. The source commit recorded for the older READY
+            domain alias is unresolved, so this manifest does not establish which features that
+            alias serves. The newest deployment candidate is BLOCKED and has no production target.
+            This page review did not rerun user flows. The wider Intelligence OS, public AI, DLAS,
+            marketplace, and payments remain separate from this release.
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
             <a
@@ -118,7 +118,7 @@ function AppPage() {
         <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
           <SectionHeading
             eyebrow="Current boundary"
-            title="A bounded release does not mean the full future platform is live."
+            title="An existing alias does not establish the features the public release serves."
             subtitle="The existing alias, manifest status, and latest deployment state are distinct pieces of evidence."
           />
           <div className="space-y-3">
@@ -139,11 +139,11 @@ function AppPage() {
         <div className="mx-auto max-w-4xl rounded-3xl border-hairline bg-card/50 p-8 text-center">
           <LayoutDashboard className="mx-auto h-7 w-7 text-[var(--gold)]" />
           <h2 className="mt-5 font-serif text-4xl text-foreground">
-            Continue from the actual app.
+            Continue to the designated Reflect + Act destination.
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-foreground/68">
-            UNDERSTAND explains the ecosystem. LEARN lives on meUusSoul. REFLECT + ACT continues
-            through the bounded authenticated app.
+            UNDERSTAND explains the ecosystem. LEARN lives on meUusSoul. The REFLECT + ACT destination
+            remains under release-lineage and feature-acceptance verification.
           </p>
           <a
             href="https://www.meuus.app/"
