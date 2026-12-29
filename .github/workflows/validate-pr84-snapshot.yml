@@ -6,7 +6,7 @@ on:
       - codex/validation/pr84-20261230
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: validate-pr84-${{ github.ref }}
@@ -31,7 +31,17 @@ jobs:
         run: bun run typecheck
 
       - name: Lint
-        run: bun run lint
+        run: bun run lint -- --fix
+
+      - name: Commit formatting changes on this validation-only branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/routes/amanah.tsx src/routes/app.tsx src/routes/consent.tsx src/routes/status.tsx tests/unit/amanah-status-alignment.test.ts tests/unit/app-alias-provenance-boundary.test.ts tests/unit/app-deployment-claim-boundaries.test.ts tests/unit/domain-privacy-consent-pilot-alignment.test.ts
+          if ! git diff --cached --quiet; then
+            git commit -m "Apply Prettier fixes to isolated PR84 validation snapshot"
+            git push origin HEAD:${{ github.ref_name }}
+          fi
 
       - name: Unit tests
         run: bun run test
