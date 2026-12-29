@@ -22,7 +22,9 @@ test("privacy notice identifies manifest limits and missing technical disclosure
 
   expect(source).toContain("capability manifest marks authentication, Dashboard");
   expect(source).toContain("LIVE_PRODUCTION");
-  expect(source).toContain("does not establish authenticated-record persistence");
+  expect(source).toContain("does not establish which capabilities the currently aliased release serves");
+  expect(source).toContain("that release's source provenance is unresolved");
+  expect(source).toContain("authenticated-record persistence, session restoration, or sign-out behavior have not been re-tested");
   expect(source).toContain("does not yet document every pilot data flow");
   expect(source).toContain("Do not submit sensitive personal information");
   expect(source).not.toContain("authenticated records, and Growth Paths");
@@ -32,7 +34,8 @@ test("consent page does not present manifest status as fresh acceptance", async 
   const source = await readRoute("consent");
 
   expect(source).toContain("capability manifest marks authentication, Dashboard");
-  expect(source).toContain("not fresh end-to-end acceptance");
+  expect(source).toContain("not fresh end-to-end acceptance and does not establish which capabilities the currently aliased release serves");
+  expect(source).toContain("that release's source provenance is unresolved");
   expect(source).toContain("DLAS service");
   expect(source).toContain("Do not submit sensitive personal information through a feature");
   expect(source).not.toContain("A bounded authenticated app pilot is live");
