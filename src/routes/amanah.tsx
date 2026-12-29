@@ -100,17 +100,15 @@ const AGREEMENT = [
 ] as const;
 
 const CURRENT_NOT_LIVE = [
-  "Full app",
-  "Backend",
-  "Accounts",
-  "AI runtime",
-  "DLAS runtime",
-  "Cloud storage",
+  "Complete ecosystem app",
+  "Public AI analysis or advice runtime",
+  "DLAS engine or runtime",
+  "Automated assessment or decisions",
+  "Ecosystem-wide cloud storage",
   "Payments",
   "Rewards",
   "Subscriptions",
-  "Dashboards",
-  "Full service systems",
+  "Full operating service systems",
 ] as const;
 
 function AmanahPage() {
@@ -250,10 +248,13 @@ function AmanahPage() {
               The full system must not be claimed before it is verified.
             </h2>
             <p className="mt-5 text-sm leading-relaxed text-foreground/70 sm:text-base">
-              `meuus.org/status` remains the current public truth checkpoint until replaced by a
-              newer approved source-of-truth. Domains must not contradict each other. `meuus.app`
-              and `meuussoul.com` must be aligned with the same truth before they can represent
-              public readiness.
+              The bounded authenticated `meuus.app` pilot described on `meuus.org/status`
+              has verified sign-in, Dashboard, Profile, authenticated records, Growth Paths,
+              session restoration, and sign-out. That limited pilot is not the complete ecosystem
+              app and does not establish public AI analysis, DLAS runtime, payments, rewards,
+              subscriptions, or automated decisions. `meuus.org/status` remains the current
+              public truth checkpoint until replaced by a newer approved source-of-truth. All
+              domains must keep their claims aligned with that checkpoint.
             </p>
           </div>
           <div className="rounded-3xl border-hairline bg-card/50 p-7">
