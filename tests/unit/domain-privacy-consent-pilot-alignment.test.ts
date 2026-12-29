@@ -12,7 +12,7 @@ test("domain guide distinguishes the bounded app pilot from the wider ecosystem"
 
   expect(source).toContain("Live bounded pilot");
   expect(source).toContain("A bounded");
-  expect(source).toContain("meuus.app pilot is live");
+  expect(source).toContain("meUus.app pilot is live");
   expect(source).toContain("not mean every feature");
   expect(source).not.toContain("every feature, app, knowledge hub, AI system, DLAS service, account, dashboard, or");
 });
