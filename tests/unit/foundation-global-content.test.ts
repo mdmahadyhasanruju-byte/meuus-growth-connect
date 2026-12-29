@@ -18,6 +18,40 @@ test("foundation page explains the connected ecosystem without stale execution i
   expect(source).toContain("meuus.app");
   expect(source).toContain("rujbel.org");
 
+  for (const layer of [
+    "Language",
+    "Knowledge",
+    "Evidence",
+    "Memory",
+    "Learning",
+    "Creation",
+    "Profile",
+    "Opportunity",
+    "Value",
+    "AI",
+  ]) {
+    expect(source).toContain(`"${layer}"`);
+  }
+
+  for (const step of [
+    "Understand",
+    "Learn",
+    "Reflect",
+    "Choose",
+    "Act",
+    "Review",
+    "Grow",
+    "Help, receive help, and create value",
+    "Connect with U",
+    "Become US",
+  ]) {
+    expect(source).toContain(`"${step}"`);
+  }
+
+  for (const role of ["UNDERSTAND", "LEARN", "REFLECT · ACT", "FOUNDER ARCHIVE"]) {
+    expect(source).toContain(role);
+  }
+
   for (const pillar of [
     "Legal Hub",
     "Business Hub",
