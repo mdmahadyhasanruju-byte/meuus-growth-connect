@@ -60,13 +60,13 @@ const DOMAINS = [
   {
     domain: "meuus.app",
     label: "Reflect + Act",
-    status: "Existing production alias · bounded release",
+    status: "Existing alias · release provenance unresolved",
     summary:
-      "The Reflect + Act domain retains aliases to an earlier READY production release. The newest deployment candidate is blocked, so current release status and feature acceptance must be read carefully.",
+      "The Reflect + Act domain retains aliases to an older READY deployment, but its recorded source commit is unresolved. The current release's served features therefore remain unverified; the newest deployment candidate is blocked.",
     points: [
       "The app destination is https://www.meuus.app/; meuus.org/app remains a truth-bounded gateway.",
-      "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This website review did not rerun those user flows.",
-      "The aliases remain on a READY deployment created 27 November 2026 (Bangladesh time); the newest deployment candidate, created 16 December 2026 (Bangladesh time), is BLOCKED and has no production target. Exact source-to-deployment commit provenance remains unresolved.",
+      "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION, but the unresolved source commit prevents attributing those capabilities to the older READY alias. This website review did not rerun those user flows.",
+      "The aliases remain on a READY deployment created 27 November 2026 (Bangladesh time); the newest deployment candidate, created 16 December 2026 (Bangladesh time), is BLOCKED and has no production target. Exact source-to-deployment commit provenance remains unresolved, so the repository manifest is not proof of the features served by the alias.",
       "A browser-local Journey also remains available on the public UNDERSTAND surface. Public AI, a DLAS service, marketplace execution, payments, subscriptions, rewards, certifications, and automated-authority claims are not established by the app release.",
     ],
     links: [
