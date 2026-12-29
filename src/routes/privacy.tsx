@@ -11,13 +11,13 @@ export const Route = createFileRoute("/privacy")({
       {
         name: "description",
         content:
-          "Privacy information for the current meUus public foundation and browser-local prototype layers.",
+          "Privacy information for the meUus public foundation, browser-local Journey, and the meUus.app domain alias, whose served capabilities remain unverified.",
       },
       { property: "og:title", content: "Privacy — meUus" },
       {
         property: "og:description",
         content:
-          "Privacy information for the current meUus public foundation and browser-local prototype layers.",
+          "Privacy information for the meUus public foundation, browser-local Journey, and the meUus.app domain alias, whose served capabilities remain unverified.",
       },
     ],
   }),
@@ -27,10 +27,11 @@ export const Route = createFileRoute("/privacy")({
 const PRIVACY_POINTS = [
   "meUus currently provides a public foundation and bounded prototypes.",
   "Current Journey progress is browser-local unless a page clearly says otherwise.",
-  "The public site does not currently provide live AI analysis, full DLAS services, accounts, dashboards, payments, subscriptions, rewards, or cloud profile storage.",
-  "Expression-of-interest forms, if used, are manual and should not include sensitive personal information unless specifically requested and explained.",
+  "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This source record is not a fresh end-to-end acceptance test and does not establish which capabilities the currently aliased release serves; that release's source provenance is unresolved, and authenticated-record persistence, session restoration, or sign-out behavior have not been re-tested. The existing domain aliases point to an earlier READY release; the newest deployment candidate is BLOCKED and has no production target.",
+  "This initial public privacy page does not yet document every pilot data flow, storage location, retention period, deletion process, or service provider. Do not submit sensitive personal information until the applicable notice explains these points.",
+  "The `/join` form asks for a name, email address, optional phone number, and message, then prepares a draft to hello@meuus.org in the visitor's own email app. The site does not submit or store that form through a meUus backend; the message is received only if the visitor chooses to send it. Email-provider and recipient-mailbox retention and access controls are not documented on this page.",
   "Visitors should avoid entering medical, legal, financial, emergency, identity-sensitive, or highly personal information into public forms.",
-  "Future app, DLAS, AI, and account features will require clearer consent, privacy, retention, and deletion rules before use.",
+  "Future app expansion, DLAS, and AI features require clear consent, privacy, retention, and deletion rules before use.",
   "Contact or interest information may be reviewed manually for project communication only.",
 ] as const;
 
@@ -65,8 +66,8 @@ function PrivacyPage() {
         <div className="mx-auto max-w-6xl">
           <SectionHeading
             eyebrow="Current truth"
-            title="Use the current public foundation with care."
-            subtitle="The current public foundation should collect less, claim less, and explain limits clearly before deeper app, AI, DLAS, or account features exist."
+            title="Use current meUus surfaces with care."
+            subtitle="The public foundation, browser-local Journey, and meUus.app domain alias are distinct. The alias's served capabilities remain unverified. The app repository manifest records a bounded set of LIVE_PRODUCTION features, but this initial notice is not a complete technical privacy notice for every pilot data flow."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {PRIVACY_POINTS.map((point) => (
