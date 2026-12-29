@@ -69,7 +69,7 @@ test("privacy and consent explain the manual join email handoff", async () => {
     expect(source).toContain("hello@meuus.org");
     expect(source).toContain("optional phone");
     expect(source).toMatch(/does not submit|not submitted/);
-    expect(source).toContain("unless the visitor");
+    expect(source).toMatch(/unless the visitor|only if the visitor/);
   }
 
   expect(join).toContain("No backend is wired yet");
