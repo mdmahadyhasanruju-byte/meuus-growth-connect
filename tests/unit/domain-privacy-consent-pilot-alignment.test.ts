@@ -33,7 +33,7 @@ test("consent page does not present manifest status as fresh acceptance", async 
 
   expect(source).toContain("capability manifest marks authentication, Dashboard");
   expect(source).toContain("not fresh end-to-end acceptance");
-  expect(source).toContain("full DLAS");
+  expect(source).toContain("DLAS service");
   expect(source).toContain("Do not submit sensitive personal information through a feature");
   expect(source).not.toContain("A bounded authenticated app pilot is live");
 });
