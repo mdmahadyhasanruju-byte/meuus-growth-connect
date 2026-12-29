@@ -31,7 +31,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "A bounded public foundation and authenticated app pilot for learning, reflection, and responsible next steps.",
+          "A bounded public foundation and a repository-recorded app capability set for learning, reflection, and responsible next steps.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -42,17 +42,17 @@ export const Route = createFileRoute("/")({
 
 const PROOF_POINTS = [
   "Live public foundation",
-  "Verified app sign-in",
-  "Session restoration",
+  "App capabilities recorded",
+  "End-to-end flow acceptance pending",
   "Claim ≤ Evidence",
 ] as const;
 
 const STARTING_PATHS = [
   {
-    eyebrow: "Live bounded pilot",
+    eyebrow: "Recorded app capabilities",
     title: "meUus App",
     description:
-      "Sign in, return to your Dashboard and Profile, and continue through Growth Paths with session restoration.",
+      "The repository capability manifest records authentication, Dashboard, Profile, and Growth Paths as LIVE_PRODUCTION. This record is not fresh end-to-end acceptance; persistence, session restoration, and sign-out remain unverified.",
     href: "https://www.meuus.app/",
     external: true,
     icon: LayoutDashboard,
@@ -166,10 +166,10 @@ function ProductPreview() {
             </div>
             <div className="mt-24 hidden rounded-2xl border border-slate-950/8 bg-white p-3 sm:block">
               <div className="flex items-center gap-2 text-[0.68rem] font-semibold text-slate-700">
-                <LockKeyhole className="h-3.5 w-3.5 text-[#19a974]" /> Session restored
+                <LockKeyhole className="h-3.5 w-3.5 text-[#19a974]" /> Session restoration not freshly verified
               </div>
               <p className="mt-1.5 text-[0.62rem] leading-4 text-slate-500">
-                Return to your authenticated space.
+                This flow still needs end-to-end verification.
               </p>
             </div>
           </aside>
@@ -213,7 +213,7 @@ function ProductPreview() {
                 <Fingerprint className="h-5 w-5 text-[#b27b00]" />
                 <p className="mt-8 text-sm font-bold text-slate-900">Profile</p>
                 <p className="mt-1 text-[0.68rem] leading-4 text-slate-500">
-                  Your authenticated record.
+                  Profile capability recorded in the repository manifest.
                 </p>
               </div>
               <div className="rounded-2xl border border-slate-950/8 bg-[#e8f8f1] p-4">
@@ -234,7 +234,7 @@ function ProductPreview() {
         </span>
         <span>
           <span className="block text-xs font-bold text-slate-900">Bounded pilot</span>
-          <span className="block text-[0.65rem] text-slate-500">Verified authenticated flow</span>
+          <span className="block text-[0.65rem] text-slate-500">End-to-end flow acceptance pending</span>
         </span>
       </div>
     </div>
@@ -296,7 +296,7 @@ function HomePage() {
       </section>
 
       <section
-        aria-label="Verified current state"
+        aria-label="Recorded current state"
         className="border-y border-slate-950/10 bg-white"
       >
         <div className="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-y divide-slate-950/8 px-4 sm:px-6 md:grid-cols-4 md:divide-y-0">
@@ -412,8 +412,8 @@ function HomePage() {
           </div>
           <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
             <p className="max-w-3xl text-sm leading-6 text-white/65">
-              The current Journey is browser-local. The authenticated app pilot and the Journey are
-              separate evidenced surfaces; neither proves a complete ecosystem.
+              The app capability manifest records several features as LIVE_PRODUCTION, but it is not
+              fresh end-to-end acceptance. Journey is browser-local; neither proves a complete ecosystem.
             </p>
             <Link
               to="/status"
@@ -467,7 +467,7 @@ function HomePage() {
               </span>
               <div>
                 <p className="text-sm font-bold text-slate-950">Current public boundaries</p>
-                <p className="mt-1 text-xs text-slate-500">Updated against verified evidence</p>
+                <p className="mt-1 text-xs text-slate-500">Updated against available repository evidence</p>
               </div>
             </div>
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
@@ -540,7 +540,7 @@ function HomePage() {
             You do not need the whole answer to choose one honest next step.
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-600">
-            Begin with the authenticated app pilot, explore the public learning foundation, or
+            Review the recorded app capabilities, explore the public learning foundation, or
             verify the exact current state before continuing.
           </p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
