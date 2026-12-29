@@ -52,7 +52,7 @@ const STARTING_PATHS = [
     eyebrow: "Recorded app capabilities",
     title: "meUus App",
     description:
-      "The repository capability manifest records authentication, Dashboard, Profile, and Growth Paths as LIVE_PRODUCTION. This record is not fresh end-to-end acceptance; persistence, session restoration, and sign-out remain unverified.",
+      "The repository capability manifest records authentication, Dashboard, Profile, and Growth Paths as LIVE_PRODUCTION. This record is not fresh end-to-end acceptance and does not establish which capabilities the currently aliased deployment serves; persistence, session restoration, and sign-out remain unverified.",
     href: "https://www.meuus.app/",
     external: true,
     icon: LayoutDashboard,
