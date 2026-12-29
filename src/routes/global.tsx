@@ -7,100 +7,108 @@ import { ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/global")({
   head: () => ({
     meta: [
-      { title: "Global — meUus Public Foundation" },
+      { title: "Global Vision — meUus Public Foundation" },
       {
         name: "description",
         content:
-          "A global-facing view of the meUus public foundation, current learning layers, and future human-development architecture.",
+          "The global human-development vision of meUus: local context first, shared dignity, and evidence-led growth without unsupported market or service claims.",
       },
-      { property: "og:title", content: "Global — meUus Public Foundation" },
+      { property: "og:title", content: "Global Vision — meUus Public Foundation" },
       {
         property: "og:description",
         content:
-          "A global-facing view of the meUus public foundation, current learning layers, and future human-development architecture.",
+          "Local first. Global by consequence. A long-term vision grounded in evidence and human dignity.",
       },
     ],
   }),
   component: GlobalPage,
 });
 
-const MARKETS = [
+const HORIZONS = [
   {
-    phase: "Phase 1",
+    label: "Starting context",
     flag: "🇧🇩",
     name: "Bangladesh",
-    body: "Home. Where the pillar ideas are tested and evidence is built gradually.",
-    stat: "170M+ people",
+    body: "The starting context for meUus: understand local needs, learn with communities, and build evidence responsibly. This does not imply national coverage or a nationwide operating service.",
+    status: "Initial context",
   },
   {
-    phase: "Phase 2",
+    label: "Possible future context",
     flag: "🌐",
-    name: "Gulf Diaspora",
-    body: "Bangladeshi workers and families across UAE, KSA, Qatar, Oman, Kuwait — remittance, hiring, mental support.",
-    stat: "3M+ diaspora",
+    name: "Bangladeshi diaspora",
+    body: "A possible future context for culturally relevant learning and trusted information for workers and families. No live hiring, counselling, placement, or remittance service is implied.",
+    status: "Future possibility",
   },
   {
-    phase: "Phase 3",
+    label: "Long-term possibility",
     flag: "🇮🇳 🇵🇰 🇳🇵",
-    name: "South Asia Corridor",
-    body: "India, Pakistan, Nepal — shared labour markets, shared language, shared challenges.",
-    stat: "1.8B+ region",
+    name: "South Asia",
+    body: "A region with diverse languages, laws, cultures, and local realities. Any future work would require country-specific research, partnerships, safeguards, and evidence.",
+    status: "Not a rollout commitment",
   },
   {
-    phase: "Phase 4",
+    label: "Long-term possibility",
     flag: "🌏",
-    name: "Emerging Markets",
-    body: "Southeast Asia and Africa — where the meUus model of integrated human development scales further.",
-    stat: "Billions",
+    name: "Other regions",
+    body: "Future exploration beyond the initial context would depend on demonstrated value, local leadership, legal review, accessibility, and sustainable operations.",
+    status: "Not currently operating",
   },
   {
-    phase: "Phase 5",
+    label: "Guiding aspiration",
     flag: "✺",
-    name: "Every soul, everywhere",
-    body: "Borderless ecosystem. Every person, every opportunity, every step toward a life worth living.",
-    stat: "Infinite",
+    name: "Every person, everywhere",
+    body: "A universal principle of dignity and opportunity: geography should not determine whose needs are understood or whose potential is respected.",
+    status: "Vision, not a market claim",
   },
 ];
 
-const FEATURES = [
-  ["Multilingual", "Bangla, English, Arabic, Hindi, Urdu, Nepali — and growing."],
+const PRINCIPLES = [
   [
-    "Cross-border hiring",
-    "Future concept: employer verification and transparent placement would require separate legal, operational, and evidence review.",
-  ],
-  ["Remittance bridge", "Future integration for safer, cheaper, faster transfers."],
-  [
-    "DLAS in every language",
-    "A future DLAS concept would require cultural, linguistic, consent, validation, and governance review before use.",
+    "Language access",
+    "Language support must be verified for each page and product. A language listed in a vision is not proof of complete translation or service availability.",
   ],
   [
-    "Low-bandwidth first",
-    "Built to work for the worker with a $40 phone, not the executive with fibre.",
+    "Work and livelihood",
+    "Future learning and opportunity pathways require employer verification, legal review, safeguarding, and evidence. No job or placement guarantee is made.",
   ],
   [
-    "Diaspora networks",
-    "Future concept: connect families to reviewed information, learning, and support pathways without claiming live counselling, work placement, or cross-border services.",
+    "Money and payments",
+    "A future remittance or payment idea is not a live financial service. Availability, licensing, partners, and consumer protections would need independent verification.",
   ],
   [
-    "District-aware",
-    "Future concept: local content, local leaders, and local trust would require evidence before being surfaced through any platform.",
+    "Development reflection",
+    "DLAS is a developmental concept, not diagnosis, ranking, or a measure of human worth. Any use requires consent, validation, and human oversight.",
   ],
-  ["Faith-respectful", "Designed with respect for belief, never against it."],
+  [
+    "Low-bandwidth access",
+    "Accessible, low-bandwidth design is a priority to test. It is not a performance guarantee until measured on real devices and networks.",
+  ],
+  [
+    "Family and community",
+    "Future resources may connect people with reviewed information and learning. They must not be represented as live counselling, clinical care, or official support services.",
+  ],
+  [
+    "Local context",
+    "District-level knowledge and community participation require transparent sourcing and consent. No local endorsement or representation is implied without evidence.",
+  ],
+  [
+    "Faith and worldview",
+    "People's beliefs deserve respect. Religious material must be attributed carefully and must not be presented as a substitute for qualified religious scholarship.",
+  ],
 ];
 
 const BELIEFS = [
-  "Geography should not decide opportunity.",
-  "A worker in Sylhet deserves the same dignity as one in Dubai.",
+  "Geography should not decide human dignity or the right to learn.",
+  "A person in Sylhet deserves the same respect as a person anywhere else.",
   "Language is a bridge, not a barrier.",
   "Local first. Global by consequence.",
-  "Every soul deserves a real next step.",
+  "Every person deserves an honest next step, not an exaggerated promise.",
 ];
 
 function GlobalPage() {
   return (
     <div className="relative isolate overflow-x-hidden">
-      {/* HERO */}
-      <section className="relative flex min-h-[70svh] flex-col items-center justify-center px-4 pt-32 pb-16 text-center sm:px-6">
+      <section className="relative flex min-h-[70svh] flex-col items-center justify-center px-4 pb-16 pt-32 text-center sm:px-6">
         <ParticleCanvas density={60} />
         <AnimatedOrb
           className="left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2"
@@ -110,127 +118,139 @@ function GlobalPage() {
         <AnimatedOrb className="-right-32 top-0" color="oklch(0.82 0.13 80)" size={500} />
         <div className="relative z-10 animate-fade-up">
           <div className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-4 py-1.5 text-xs uppercase tracking-[0.3em] text-foreground/70">
-            The Reach
+            A long-term vision
           </div>
           <h1 className="mt-6 font-serif text-5xl font-medium leading-[1.02] sm:text-7xl md:text-8xl">
             meUus <span className="italic text-gradient-gold">Global</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-foreground/70">
-            From Bangladesh — to every soul, across every border.
+            From Bangladesh, with a vision that respects every person and every place.
           </p>
-          <div className="mt-10 flex flex-wrap justify-center gap-6 text-center text-sm">
+          <div className="mx-auto mt-10 grid max-w-4xl gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              ["170M+", "Home market"],
-              ["5", "Expansion phases"],
-              ["3M+", "Diaspora"],
-              ["∞", "Vision"],
-            ].map(([v, l]) => (
-              <div key={l} className="rounded-xl border-hairline bg-glass px-5 py-3">
-                <div className="font-serif text-2xl text-gradient-violet">{v}</div>
-                <div className="text-xs uppercase tracking-[0.2em] text-foreground/55">{l}</div>
+              ["Local first", "Start with context"],
+              ["Evidence-led", "Show what is known"],
+              ["Human-centred", "Respect agency"],
+              ["Global in vision", "No premature claims"],
+            ].map(([value, label]) => (
+              <div key={value} className="rounded-xl border-hairline bg-glass px-5 py-4">
+                <div className="font-serif text-xl text-gradient-violet">{value}</div>
+                <div className="mt-1 text-xs uppercase tracking-[0.16em] text-foreground/55">
+                  {label}
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* MARKETS */}
       <section className="relative px-4 py-24 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <SectionHeading
-            eyebrow="Expansion"
+            eyebrow="Geographic imagination"
             title={
               <>
-                Five phases. <em className="italic">One destination.</em>
+                Different contexts. <em className="italic">One standard of dignity.</em>
               </>
             }
-            subtitle="Local first. Global by consequence. Never by force."
+            subtitle="These horizons describe possible contexts for learning and future exploration. They are not a launch schedule, market-size estimate, or claim of current service coverage."
           />
           <div className="mt-16 space-y-5">
-            {MARKETS.map((m, i) => (
-              <div
-                key={m.name}
-                className="grid items-center gap-6 rounded-3xl border-hairline bg-card/40 p-7 md:grid-cols-[auto_1fr_auto]"
+            {HORIZONS.map((horizon) => (
+              <article
+                key={horizon.name}
+                className="grid items-start gap-5 rounded-3xl border-hairline bg-card/40 p-7 md:grid-cols-[auto_1fr_auto]"
               >
-                <div className="text-5xl">{m.flag}</div>
+                <div className="text-4xl" aria-hidden="true">
+                  {horizon.flag}
+                </div>
                 <div>
                   <div className="text-xs uppercase tracking-[0.25em] text-[var(--gold)]/85">
-                    {m.phase}
+                    {horizon.label}
                   </div>
-                  <h3 className="mt-1 font-serif text-3xl text-foreground">{m.name}</h3>
-                  <p className="mt-2 text-foreground/65">{m.body}</p>
+                  <h3 className="mt-1 font-serif text-3xl text-foreground">{horizon.name}</h3>
+                  <p className="mt-2 leading-relaxed text-foreground/65">{horizon.body}</p>
                 </div>
-                <div className="text-right">
-                  <div className="font-serif text-xl text-gradient-violet">{m.stat}</div>
-                  <div className="text-xs uppercase tracking-[0.2em] text-foreground/45">
-                    {i === MARKETS.length - 1 ? "Vision" : "Target"}
-                  </div>
+                <div className="md:text-right">
+                  <span className="inline-flex rounded-full border border-foreground/10 bg-background/40 px-3 py-1.5 text-xs text-foreground/60">
+                    {horizon.status}
+                  </span>
                 </div>
-              </div>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* FEATURES */}
       <section className="relative px-4 py-24 sm:px-6">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
-            eyebrow="Built for the world"
+            eyebrow="Design principles and boundaries"
             title={
               <>
-                The future vision <em className="italic">stays evidence-bound</em>
+                A global vision <em className="italic">must stay evidence-bound.</em>
               </>
             }
+            subtitle="The following are design directions and future concepts, not statements that these services are currently available."
           />
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {FEATURES.map(([t, b]) => (
-              <div key={t} className="rounded-xl border-hairline bg-card/40 p-5">
-                <h3 className="font-serif text-lg text-foreground">{t}</h3>
-                <p className="mt-2 text-sm text-foreground/60">{b}</p>
-              </div>
+            {PRINCIPLES.map(([title, body]) => (
+              <article key={title} className="rounded-xl border-hairline bg-card/40 p-5">
+                <h3 className="font-serif text-lg text-foreground">{title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-foreground/60">{body}</p>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* BELIEFS */}
       <section className="relative px-4 py-24 sm:px-6">
         <div className="mx-auto max-w-3xl">
           <SectionHeading
-            eyebrow="What we believe"
-            title="Five beliefs that guide the global path"
+            eyebrow="What guides the global path"
+            title="Five beliefs, held with humility"
           />
           <ol className="mt-12 space-y-5">
-            {BELIEFS.map((b, i) => (
-              <li key={b} className="flex gap-5 rounded-2xl border-hairline bg-card/40 p-6">
-                <span className="font-serif text-2xl text-[var(--gold)]">0{i + 1}</span>
-                <p className="font-serif text-lg italic text-foreground/85">"{b}"</p>
+            {BELIEFS.map((belief, index) => (
+              <li key={belief} className="flex gap-5 rounded-2xl border-hairline bg-card/40 p-6">
+                <span className="font-serif text-2xl text-[var(--gold)]">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <p className="font-serif text-lg italic text-foreground/85">{belief}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      {/* CTA */}
       <section className="px-4 py-24 sm:px-6">
         <div className="mx-auto max-w-3xl text-center">
           <p className="font-serif text-3xl italic text-foreground/85 sm:text-4xl">
-            "Bringing meUus alive — one soul, one opportunity, one country at a time."
+            "Local first. Global by consequence. Human dignity at every step."
+          </p>
+          <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-foreground/60">
+            The vision can be broad while the public claims remain precise. Check the current status
+            before treating any future concept as an available service.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <Link
+              to="/status"
+              className="rounded-full border-hairline bg-glass px-7 py-3.5 text-sm text-foreground"
+            >
+              Check current status
+            </Link>
             <Link
               to="/join"
               search={{}}
               className="rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-glow-violet"
             >
-              Join the journey
+              Express interest
             </Link>
             <Link
               to="/ecosystem"
               className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-7 py-3.5 text-sm text-foreground"
             >
-              See the ecosystem <ArrowRight className="h-4 w-4" />
+              Explore the ecosystem <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </div>
