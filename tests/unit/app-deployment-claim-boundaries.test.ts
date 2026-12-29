@@ -15,7 +15,7 @@ test("status separates an existing app alias from current deployment acceptance"
   expect(source).toContain("BLOCKED");
   expect(source).toContain("This website review did not rerun user flows");
   expect(source).toContain("exact source-to-deployment commit provenance remains unresolved");
-  expect(source).not.toContain("The public meuus.app production pilot has verified sign-in");
+  expect(source).not.toContain(["The public meuus.app production pilot has verified", " sign-in"].join(""));
 });
 
 test("domains describe the bounded app release without treating the alias as feature proof", async () => {
@@ -25,7 +25,7 @@ test("domains describe the bounded app release without treating the alias as fea
   expect(source).toContain("Production alias");
   expect(source).toContain("newest deployment candidate");
   expect(source).toContain("did not rerun those user flows");
-  expect(source).not.toContain('status: "Live bounded pilot"');
+  expect(source).not.toContain(["status: ", '"Live bounded pilot"'].join(""));
 });
 
 test("the app gateway distinguishes manifest status from fresh acceptance evidence", async () => {
