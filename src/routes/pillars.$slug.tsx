@@ -97,6 +97,58 @@ function PillarPage() {
         </div>
       </section>
 
+      {p.slug === "alive-bangladesh" && (
+        <section className="px-4 pb-10 sm:px-6">
+          <div className="mx-auto max-w-5xl rounded-3xl border-hairline bg-card/50 p-7">
+            <div className="text-xs uppercase tracking-[0.25em] text-[var(--gold)]/85">
+              Preserved prototype record
+            </div>
+            <h2 className="mt-3 font-serif text-2xl text-foreground">
+              A bounded prototype exists; a live public service is not verified.
+            </h2>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/70">
+              The separate aLive Bangladesh repository preserves coordinator source code and
+              historical synthetic demo records. Those records do not establish current production
+              availability, real-world field validation, national coverage, government authority,
+              or an operating district programme.
+            </p>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <a
+                href="https://github.com/mdmahadyhasanruju-byte/alive-bangladesh-coordinator-meta-ai/tree/master/src"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-4 py-2 text-xs font-medium text-foreground hover:bg-white/10 transition"
+              >
+                Inspect preserved prototype source
+                <ArrowRight className="h-3.5 w-3.5" />
+              </a>
+              <a
+                href="https://github.com/mdmahadyhasanruju-byte/alive-bangladesh-coordinator-meta-ai/blob/master/docs/TEST_EVIDENCE.md"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-4 py-2 text-xs font-medium text-foreground hover:bg-white/10 transition"
+              >
+                Read synthetic test evidence
+                <ArrowRight className="h-3.5 w-3.5" />
+              </a>
+              <a
+                href="https://github.com/mdmahadyhasanruju-byte/alive-bangladesh-coordinator-meta-ai/blob/master/docs/LIVE_E2E_TEST.md"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-4 py-2 text-xs font-medium text-foreground hover:bg-white/10 transition"
+              >
+                Read historical demo flow
+                <ArrowRight className="h-3.5 w-3.5" />
+              </a>
+            </div>
+            <p className="mt-4 text-xs text-foreground/50">
+              Historical test records use synthetic examples. They are not current production
+              verification or proof of participant outcomes.
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* SERVICES */}
       <section className="px-4 py-20 sm:px-6">
         <div className="mx-auto max-w-5xl">
