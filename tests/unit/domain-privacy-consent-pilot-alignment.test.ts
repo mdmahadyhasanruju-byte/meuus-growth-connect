@@ -10,7 +10,7 @@ async function readRoute(route: string) {
 test("domain guide distinguishes manifest status, deployment alias, and fresh acceptance", async () => {
   const source = await readRoute("domains");
 
-  expect(source).toContain("Existing production alias · bounded release");
+  expect(source).toContain("Existing alias · release provenance unresolved");
   expect(source).toContain("LIVE_PRODUCTION");
   expect(source).toContain("newest deployment candidate");
   expect(source).toContain("did not rerun those user flows");
