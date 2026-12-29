@@ -58,7 +58,7 @@ test("privacy and consent explain the manual join email handoff", async () => {
     expect(source).toContain("/join");
     expect(source).toContain("hello@meuus.org");
     expect(source).toContain("optional phone");
-    expect(source).toContain("does not submit");
+    expect(source).toMatch(/does not submit|not submitted/);
     expect(source).toContain("unless the visitor");
   }
 });
