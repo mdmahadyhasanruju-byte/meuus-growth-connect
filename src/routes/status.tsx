@@ -41,7 +41,7 @@ const STATUS_ITEMS = [
     label: "Existing production alias",
     icon: CircleDot,
     title: "meuus.app bounded app release",
-    body: "Vercel maps meuus.app and www.meuus.app to an older READY production deployment created 27 November 2026 (Bangladesh time). The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. The newest deployment candidate, created 16 December 2026 (Bangladesh time), is BLOCKED and has no production target. This website review did not rerun user flows, and exact source-to-deployment commit provenance remains unresolved. Treat these as code-recorded pilot capabilities, not fresh acceptance results.",
+    body: "Vercel maps meuus.app and www.meuus.app to an older READY production deployment created 27 November 2026 (Bangladesh time). The app repository capability manifest records authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. However, the source commit recorded for the older READY domain alias is unresolved, so the manifest does not establish which capabilities that currently aliased release serves. The newest deployment candidate, created 16 December 2026 (Bangladesh time), is BLOCKED and has no production target. This website review did not rerun user flows. Do not present the manifest labels as confirmed features of the public alias.",
   },
   {
     label: "Planned",
