@@ -26,7 +26,7 @@ test("privacy notice identifies manifest limits and missing technical disclosure
   expect(source).toContain("that release's source provenance is unresolved");
   expect(source).toContain("authenticated-record persistence, session restoration, or sign-out behavior have not been re-tested");
   expect(source).toContain("does not yet document every pilot data flow");
-  expect(source).toContain("Privacy information for the meUus public foundation, browser-local Journey, and bounded app release.");
+  expect(source).toContain("Privacy information for the meUus public foundation, browser-local Journey, and the meUus.app domain alias, whose served capabilities remain unverified.");
   expect(source).not.toContain("bounded authenticated app pilot.");
   expect(source).toContain("Do not submit sensitive personal information");
   expect(source).not.toContain("authenticated records, and Growth Paths");
@@ -44,10 +44,11 @@ test("consent page does not present manifest status as fresh acceptance", async 
 });
 
 
-test("consent metadata uses the bounded app release wording", async () => {
+test("consent metadata names the app domain alias without implying a verified feature release", async () => {
   const source = await readRoute("consent");
 
-  expect(source).toContain("bounded app release.");
+  expect(source).toContain("meuus.app domain alias.");
+  expect(source).not.toContain("bounded app release.");
   expect(source).not.toContain("bounded authenticated app pilot.");
 });
 
