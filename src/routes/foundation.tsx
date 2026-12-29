@@ -2,146 +2,169 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ParticleCanvas } from "@/components/site/ParticleCanvas";
 import { AnimatedOrb } from "@/components/site/AnimatedOrb";
 import { SectionHeading } from "@/components/site/SectionHeading";
-import { Countdown } from "@/components/site/Countdown";
 import {
   ArrowRight,
+  Brain,
   CheckCircle2,
-  Scale,
-  Sprout,
-  ShoppingBag,
-  GraduationCap,
-  Layers,
-  ShieldCheck,
   Compass,
+  GraduationCap,
+  HeartHandshake,
+  Leaf,
+  Lightbulb,
+  Scale,
+  ShieldCheck,
+  ShoppingBag,
+  Sprout,
+  Users,
 } from "lucide-react";
 
 export const Route = createFileRoute("/foundation")({
   head: () => ({
     meta: [
-      { title: "Foundation — The meUus Execution Map" },
+      { title: "Foundation — meUus | Connecting Everything" },
       {
         name: "description",
         content:
-          "A public execution map for proposed entry points, execution layers, and disciplined work before public operating claims are verified.",
+          "The principles, connected domains, development pathways, and evidence boundaries behind the meUus human-development ecosystem.",
       },
-      { property: "og:title", content: "Foundation — The meUus Execution Map" },
+      { property: "og:title", content: "Foundation — meUus | Connecting Everything" },
       {
         property: "og:description",
         content:
-          "Proposed entry points, three execution layers, and one controlled loop at a time.",
+          "Understand, learn, reflect, act, review, grow, and create value together.",
       },
     ],
   }),
   component: FoundationPage,
 });
 
-const ENTRY_POINTS = [
+const PILLARS = [
   {
-    tag: "A · Institutional",
-    title: "Legal & Taxation Chamber",
+    title: "Legal Hub",
     icon: Scale,
-    status: "Unverified offline claim",
-    points: [
-      "Professional network requires external evidence",
-      "Authority involvement requires named confirmation",
-      "Trust and credibility must be documented before public claim",
-    ],
-    role: "First institutional partner system",
-    accent: "oklch(0.78 0.14 280)",
+    description:
+      "Legal awareness, accessible information, and pathways to qualified help. It does not replace legal advice or representation.",
   },
   {
-    tag: "B · Livelihood",
-    title: "Green House Project",
-    icon: Sprout,
-    status: "Planned pilot evidence needed",
-    points: [
-      "Employment model needs evidence",
-      "Sustainability and food-security angle",
-      "Replication requires tested pilot records",
-    ],
-    role: "Pilot livelihood pillar",
-    accent: "oklch(0.78 0.16 150)",
-  },
-  {
-    tag: "C · Cashflow",
-    title: "Grocery + Home Delivery (Mirpur)",
+    title: "Business Hub",
     icon: ShoppingBag,
-    status: "Manual/offline evidence needed",
-    points: [
-      "Customer model requires dated records",
-      "Daily operations must be verified outside this repository",
-      "Possible service prototype for later platform work",
-    ],
-    role: "Cashflow + service prototype",
-    accent: "oklch(0.82 0.13 80)",
+    description:
+      "Business learning, enterprise development, and practical livelihood ideas.",
   },
   {
-    tag: "D · Intelligence",
-    title: "School + Student Assessment + Profile",
+    title: "Unemployment Buster",
     icon: GraduationCap,
-    status: "Conceptual DLAS alignment",
-    points: [
-      "Structured student profiles require consent and governance",
-      "DLAS connection is conceptual, not implemented",
-      "Long-term data use requires a reviewed privacy model",
-    ],
-    role: "Core long-term intelligence layer",
-    accent: "oklch(0.85 0.13 180)",
-  },
-] as const;
-
-const LAYERS = [
-  {
-    num: "Layer 1",
-    title: "Cashflow — Survival & Stability",
-    body: "Grocery / home service shop and the taxation–legal service integration.",
-    goal: "Money, trust, and daily operations.",
-    icon: ShoppingBag,
+    description:
+      "Learning, work readiness, and opportunity discovery without promising jobs or placement.",
   },
   {
-    num: "Layer 2",
-    title: "Real-World Pilots",
-    body: "The greenhouse project and the school assessment system.",
-    goal: "Proof of social-impact systems on the ground.",
+    title: "Mind Beautifier",
+    icon: Brain,
+    description:
+      "Reflection, personal learning, and wellbeing resources. It is not diagnosis or clinical care.",
+  },
+  {
+    title: "Drug Buster",
+    icon: HeartHandshake,
+    description:
+      "Prevention education and compassionate pathways toward appropriate support, not treatment services.",
+  },
+  {
+    title: "Family Harmony",
+    icon: Users,
+    description:
+      "Learning and practical resources for communication, care, and healthier family relationships.",
+  },
+  {
+    title: "Green Solutions",
     icon: Sprout,
+    description:
+      "Environmental responsibility, sustainable ideas, and evidence-led local initiatives.",
   },
   {
-    num: "Layer 3",
-    title: "meUus Digital System",
-    body: "Website, onboarding, future assessment concepts, and profile ideas.",
-    goal: "Scale offline learning digitally only after evidence, consent, and governance exist.",
-    icon: Layers,
+    title: "Idea Lab",
+    icon: Lightbulb,
+    description:
+      "A place to shape ideas into questions, experiments, learning, and responsible action.",
+  },
+  {
+    title: "aLive Bangladesh",
+    icon: Leaf,
+    description:
+      "A Bangladesh-focused civic-learning and development initiative, not a government or national reporting service.",
   },
 ] as const;
 
-const NEXT_SEVEN = [
+const DOMAINS = [
   {
-    step: "Step 1",
-    title: "Finish domain setup",
-    body: "Verify domain ownership, DNS, TLS, redirects, and canonical URL before any live claim.",
+    domain: "meuus.org",
+    role: "UNDERSTAND",
+    description:
+      "The public foundation: purpose, principles, evidence, current status, and trust boundaries.",
+    href: "https://meuus.org",
   },
   {
-    step: "Step 2",
-    title: "Deploy the homepage",
-    body: "Publish only after truthful status labels, validation, and deployment evidence exist.",
+    domain: "meuussoul.com",
+    role: "LEARN",
+    description:
+      "The learning and knowledge surface: books, topics, journeys, and reviewed resources.",
+    href: "https://meuussoul.com",
   },
   {
-    step: "Step 3",
-    title: "One form only",
-    body: "Use one verified contact path; the current mail-client flow does not confirm receipt.",
+    domain: "meuus.app",
+    role: "REFLECT · ACT",
+    description:
+      "The designated application surface for reflection and action. Its current alias release provenance and feature-level acceptance remain under verification; repository capability records do not establish what the live alias serves.",
+    href: "https://meuus.app",
   },
   {
-    step: "Step 4",
-    title: "Pick ONE pilot",
-    body: "Either grocery / home service OR the taxation chamber site. Not both. Not yet.",
+    domain: "rujbel.org",
+    role: "FOUNDER ARCHIVE",
+    description:
+      "The founder's story, origin records, and historical archive, kept distinct from public meUus services.",
+    href: "https://rujbel.org",
   },
 ] as const;
 
-export default function FoundationPage() {
+const DEVELOPMENT_LOOP = [
+  "Understand",
+  "Learn",
+  "Reflect",
+  "Choose",
+  "Act",
+  "Review",
+  "Grow",
+  "Help, receive help, and create value",
+  "Connect with U",
+  "Become US",
+] as const;
+
+const CONNECTING_LAYERS = [
+  "Language",
+  "Knowledge",
+  "Evidence",
+  "Memory",
+  "Learning",
+  "Creation",
+  "Profile",
+  "Opportunity",
+  "Value",
+  "AI",
+] as const;
+
+const GUARDRAILS = [
+  "Claim ≤ Evidence: public statements must not exceed what can be demonstrated.",
+  "Human responsibility remains central; AI can assist but does not become the final authority.",
+  "Personal information requires clear purpose, consent, and appropriate safeguards.",
+  "No diagnosis, human-worth scoring, or automated judgment of a person's potential.",
+  "Legal, medical, and religious content must respect qualified authority and source boundaries.",
+  "A planned pillar, prototype, or learning resource must never be presented as a completed service.",
+] as const;
+
+function FoundationPage() {
   return (
-    <div className="relative isolate">
-      {/* HERO */}
-      <section className="relative flex min-h-[70svh] flex-col items-center justify-center px-4 pt-32 pb-16 text-center sm:px-6">
+    <div className="relative isolate overflow-x-hidden">
+      <section className="relative flex min-h-[68svh] flex-col items-center justify-center px-4 pb-20 pt-32 text-center sm:px-6">
         <ParticleCanvas density={50} />
         <AnimatedOrb
           className="left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2"
@@ -151,227 +174,204 @@ export default function FoundationPage() {
         <div className="relative z-10 animate-fade-up">
           <div className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-4 py-1.5 text-xs uppercase tracking-[0.3em] text-foreground/70">
             <Compass className="h-3 w-3 text-[var(--gold)]" />
-            Before Founding · Execution Map
+            The foundation
           </div>
           <h1 className="mt-6 font-serif text-5xl font-medium leading-[1.02] sm:text-7xl">
-            The work <span className="italic text-gradient-violet">before</span> the founding
+            Connecting <span className="italic text-gradient-violet">everything.</span>
           </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg text-foreground/70">
-            Proposed entry points, three execution layers, and one controlled loop at a time until
-            The meUus Starting Point begins with Phase One. Offline operations require evidence
-            outside this repository.
+          <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-foreground/70">
+            meUus is a human-development ecosystem built around a simple direction:
+            understand more clearly, learn continuously, reflect honestly, act responsibly,
+            and create value together.
           </p>
-          <div className="mt-10">
-            <Countdown variant="compact" />
+          <p className="mx-auto mt-4 max-w-2xl text-sm text-foreground/55">
+            One connected vision does not mean every idea is already a live service. Each
+            project, page, and capability must remain clear about its actual status.
+          </p>
+          <div className="mt-9 flex flex-wrap justify-center gap-3">
+            <Link
+              to="/status"
+              className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-glow-violet transition hover:scale-[1.02]"
+            >
+              Check current status <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link
+              to="/ecosystem"
+              className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-6 py-3 text-sm text-foreground"
+            >
+              Explore the ecosystem
+            </Link>
           </div>
         </div>
       </section>
 
-      {/* WHAT WE ALREADY HAVE */}
       <section className="px-4 py-20 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <SectionHeading
-            eyebrow="01 · What needs evidence"
-            title="Four proposed entry points"
-            subtitle="This repository can describe the map. It cannot prove offline operations, customers, professionals, pilots, or revenue."
+            eyebrow="01 · The development direction"
+            title="A continuous human-development loop"
+            subtitle="Progress is not a one-time score. It is a process of understanding, learning, reflection, responsible action, and shared value."
           />
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {ENTRY_POINTS.map((e) => (
-              <div
-                key={e.title}
-                className="group relative overflow-hidden rounded-3xl border-hairline bg-card/40 p-7 transition hover:bg-card/60"
-              >
-                <div
-                  className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full opacity-30 blur-3xl transition group-hover:opacity-50"
-                  style={{ background: e.accent }}
-                />
-                <div className="relative">
-                  <div className="flex items-center justify-between">
-                    <span className="text-[0.65rem] uppercase tracking-[0.3em] text-foreground/55">
-                      {e.tag}
-                    </span>
-                    <e.icon className="h-5 w-5" style={{ color: e.accent }} />
-                  </div>
-                  <h3 className="mt-4 font-serif text-2xl text-foreground sm:text-3xl">
-                    {e.title}
-                  </h3>
-                  <p className="mt-1 text-xs uppercase tracking-[0.2em] text-foreground/45">
-                    {e.status}
-                  </p>
-                  <ul className="mt-5 space-y-2">
-                    {e.points.map((p) => (
-                      <li key={p} className="flex items-start gap-2 text-sm text-foreground/80">
-                        <CheckCircle2 className="mt-0.5 h-4 w-4 flex-none text-[var(--gold)]/80" />
-                        {p}
-                      </li>
-                    ))}
-                  </ul>
-                  <div className="mt-6 rounded-2xl border-hairline bg-background/40 px-4 py-3 text-sm">
-                    <span className="text-foreground/55">Intended role · </span>
-                    <span className="text-foreground">{e.role}</span>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* THE KEY ISSUE */}
-      <section className="px-4 py-16 sm:px-6">
-        <div className="mx-auto max-w-4xl rounded-3xl border-hairline bg-card/40 p-8 sm:p-12">
-          <span className="text-xs uppercase tracking-[0.3em] text-[var(--gold)]/85">
-            02 · The honest issue
-          </span>
-          <h2 className="mt-3 font-serif text-3xl text-foreground sm:text-4xl">
-            We are trying to build <span className="italic text-gradient-violet">everything</span>{" "}
-            at once.
-          </h2>
-          <p className="mt-5 text-foreground/75">
-            Institutions, businesses, social systems, infrastructure, AI concepts, and ownership
-            structure are too broad to claim at once. The result can become mental overload,
-            execution confusion, and slow progress in every track.
-          </p>
-          <p className="mt-4 text-foreground/75">
-            The fix is not more ideas. The fix is{" "}
-            <strong className="text-foreground">controlled execution loops</strong> — one system
-            fully working, then the next.
-          </p>
-        </div>
-      </section>
-
-      {/* THREE LAYERS */}
-      <section className="px-4 py-20 sm:px-6">
-        <div className="mx-auto max-w-6xl">
-          <SectionHeading
-            eyebrow="03 · The correct structure"
-            title="Three layers, in order"
-            subtitle="Each layer must breathe on its own before the next one starts pulling resources."
-          />
-          <div className="mt-12 grid gap-6 lg:grid-cols-3">
-            {LAYERS.map((l, i) => (
-              <div
-                key={l.num}
-                className="relative flex flex-col rounded-3xl border-hairline bg-card/40 p-7"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="font-serif text-5xl italic text-foreground/15">0{i + 1}</span>
-                  <l.icon className="h-5 w-5 text-[var(--gold)]" />
-                </div>
-                <span className="mt-2 text-[0.65rem] uppercase tracking-[0.3em] text-[var(--gold)]/85">
-                  {l.num}
-                </span>
-                <h3 className="mt-2 font-serif text-2xl text-foreground">{l.title}</h3>
-                <p className="mt-3 text-sm text-foreground/75">{l.body}</p>
-                <div className="mt-auto pt-5">
-                  <div className="rounded-2xl border-hairline bg-background/40 px-4 py-3 text-sm">
-                    <span className="text-foreground/55">Goal · </span>
-                    <span className="text-foreground">{l.goal}</span>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* OWNERSHIP CORRECTION */}
-      <section className="px-4 py-16 sm:px-6">
-        <div className="mx-auto max-w-4xl rounded-3xl border border-amber-500/20 bg-amber-500/[0.04] p-8 sm:p-12">
-          <div className="flex items-center gap-3">
-            <ShieldCheck className="h-5 w-5 text-amber-300" />
-            <span className="text-xs uppercase tracking-[0.3em] text-amber-300/90">
-              04 · Ownership correction
-            </span>
-          </div>
-          <h2 className="mt-4 font-serif text-3xl text-foreground sm:text-4xl">
-            Permanent in mission. Flexible in law.
-          </h2>
-          <p className="mt-5 text-foreground/75">
-            The instinct to say{" "}
-            <em>
-              “The portion of The Founder's family property will be used forever for meUus, never
-              sold”
-            </em>{" "}
-            is beautiful — and risky if locked informally too early.
-          </p>
-          <div className="mt-6 grid gap-4 sm:grid-cols-3">
-            {[
-              "Keep ownership legally clean",
-              "Use assets through agreements or trusts later",
-              "Do not lock anything informally at this stage",
-            ].map((x) => (
-              <div
-                key={x}
-                className="rounded-2xl border-hairline bg-background/40 p-4 text-sm text-foreground/85"
-              >
-                {x}
-              </div>
-            ))}
-          </div>
-          <p className="mt-6 text-sm text-foreground/65">
-            The mission stays permanent. The legal structure stays flexible. Early-stage systems
-            need flexibility, legal clarity, and risk protection — not informal forever-locks.
-          </p>
-        </div>
-      </section>
-
-      {/* NEXT 7 DAYS */}
-      <section className="px-4 py-20 sm:px-6">
-        <div className="mx-auto max-w-5xl">
-          <SectionHeading
-            eyebrow="05 · The next 7 days"
-            title="Forget everything big for a moment"
-            subtitle="Four steps. Nothing more. Finish them before adding a single new idea."
-          />
-          <ol className="mt-12 space-y-4">
-            {NEXT_SEVEN.map((s, i) => (
+          <ol className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+            {DEVELOPMENT_LOOP.map((step, index) => (
               <li
-                key={s.step}
-                className="flex items-start gap-5 rounded-3xl border-hairline bg-card/40 p-6 sm:p-7"
+                key={step}
+                className="flex min-h-28 items-start gap-4 rounded-2xl border-hairline bg-card/40 p-5"
               >
-                <span className="font-serif text-4xl italic text-gradient-violet sm:text-5xl">
-                  {String(i + 1).padStart(2, "0")}
+                <span className="font-serif text-2xl italic text-[var(--gold)]/80">
+                  {String(index + 1).padStart(2, "0")}
                 </span>
-                <div className="flex-1">
-                  <span className="text-[0.65rem] uppercase tracking-[0.3em] text-[var(--gold)]/85">
-                    {s.step}
-                  </span>
-                  <h3 className="mt-1 font-serif text-xl text-foreground sm:text-2xl">{s.title}</h3>
-                  <p className="mt-2 text-sm text-foreground/75">{s.body}</p>
-                </div>
+                <span className="pt-1 text-sm leading-relaxed text-foreground/80">{step}</span>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      {/* THE REAL TRUTH */}
-      <section className="px-4 pb-24 pt-8 sm:px-6">
-        <div className="mx-auto max-w-3xl rounded-3xl border-hairline bg-gradient-to-br from-card/60 via-card/30 to-card/60 p-10 text-center">
-          <span className="text-xs uppercase tracking-[0.3em] text-[var(--gold)]/85">
-            06 · The real truth
-          </span>
+      <section className="px-4 py-20 sm:px-6">
+        <div className="mx-auto max-w-6xl">
+          <SectionHeading
+            eyebrow="02 · Connected surfaces"
+            title="Different domains. One coherent direction."
+            subtitle="Each domain has a distinct responsibility. They connect through shared principles, not by pretending to be the same product."
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
+            {DOMAINS.map((domain) => (
+              <a
+                key={domain.domain}
+                href={domain.href}
+                target="_blank"
+                rel="noreferrer"
+                className="group rounded-3xl border-hairline bg-card/40 p-7 transition hover:bg-card/60"
+              >
+                <div className="text-xs uppercase tracking-[0.25em] text-[var(--gold)]/85">
+                  {domain.role}
+                </div>
+                <h3 className="mt-3 font-serif text-3xl text-foreground">{domain.domain}</h3>
+                <p className="mt-4 text-sm leading-relaxed text-foreground/70">
+                  {domain.description}
+                </p>
+                <span className="mt-6 inline-flex items-center gap-2 text-sm text-foreground/75 transition group-hover:text-[var(--gold)]">
+                  Visit domain <ArrowRight className="h-4 w-4" />
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="px-4 py-20 sm:px-6">
+        <div className="mx-auto max-w-6xl">
+          <SectionHeading
+            eyebrow="03 · Nine pillars"
+            title="Human needs are interconnected"
+            subtitle="These pillars describe areas of focus and development. They are not a claim that nine complete services are operating today."
+          />
+          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {PILLARS.map((pillar) => (
+              <article key={pillar.title} className="rounded-2xl border-hairline bg-card/40 p-6">
+                <div className="flex items-center gap-3">
+                  <pillar.icon className="h-5 w-5 text-[var(--gold)]" aria-hidden="true" />
+                  <h3 className="font-serif text-xl text-foreground">{pillar.title}</h3>
+                </div>
+                <p className="mt-4 text-sm leading-relaxed text-foreground/65">
+                  {pillar.description}
+                </p>
+                <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-foreground/10 px-3 py-1 text-[0.65rem] uppercase tracking-[0.18em] text-foreground/55">
+                  <CheckCircle2 className="h-3 w-3" />
+                  Development direction
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="px-4 py-20 sm:px-6">
+        <div className="mx-auto max-w-6xl">
+          <SectionHeading
+            eyebrow="04 · Ten connecting layers"
+            title="What helps the ecosystem connect"
+            subtitle="The layers are a design framework for continuity across people, knowledge, opportunities, and responsible technology."
+          />
+          <div className="mt-10 flex flex-wrap justify-center gap-3">
+            {CONNECTING_LAYERS.map((layer, index) => (
+              <div
+                key={layer}
+                className="rounded-full border-hairline bg-card/40 px-5 py-3 text-sm text-foreground/80"
+              >
+                <span className="mr-2 text-xs text-[var(--gold)]/80">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                {layer}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="px-4 py-20 sm:px-6">
+        <div className="mx-auto max-w-5xl rounded-3xl border-hairline bg-card/40 p-8 sm:p-12">
+          <div className="flex items-center gap-3">
+            <ShieldCheck className="h-5 w-5 text-[var(--gold)]" />
+            <span className="text-xs uppercase tracking-[0.3em] text-[var(--gold)]/85">
+              05 · Amanah and responsibility
+            </span>
+          </div>
           <h2 className="mt-4 font-serif text-3xl text-foreground sm:text-4xl">
-            We don’t need more ideas. <br className="hidden sm:block" />
-            We need <span className="italic text-gradient-violet">controlled execution loops.</span>
+            Trust is built by staying within the evidence.
           </h2>
-          <p className="mx-auto mt-5 max-w-xl text-foreground/70">
-            One system working fully. Then the next. Not parallel expansion — yet.
+          <p className="mt-5 max-w-3xl leading-relaxed text-foreground/70">
+            The ecosystem must respect human agency, privacy, consent, qualified expertise,
+            and the difference between an idea, a prototype, a pilot, and a verified service.
+          </p>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            {GUARDRAILS.map((item) => (
+              <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-foreground/75">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 flex-none text-[var(--gold)]/80" />
+                {item}
+              </li>
+            ))}
+          </ul>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link
+              to="/amanah"
+              className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-5 py-3 text-sm text-foreground"
+            >
+              Read the Amanah principles <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link
+              to="/status"
+              className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-5 py-3 text-sm text-foreground"
+            >
+              Review live status
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="px-4 pb-24 pt-8 sm:px-6">
+        <div className="mx-auto max-w-3xl text-center">
+          <p className="font-serif text-3xl italic text-foreground/85 sm:text-4xl">
+            Understand. Learn. Reflect. Act. Grow. Help one another.
+          </p>
+          <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-foreground/60">
+            meUus is a direction we build responsibly, together. The current status page
+            remains the reference for what is available today.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link
-              to="/join"
-              search={{}}
-              className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-glow-violet transition hover:scale-[1.02]"
+              to="/ecosystem"
+              className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-glow-violet"
             >
-              Join the founding loop <ArrowRight className="h-4 w-4" />
+              Explore meUus <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              to="/ecosystem"
-              className="inline-flex items-center gap-2 rounded-full border-hairline bg-glass px-6 py-3 text-sm text-foreground"
+              to="/join"
+              search={{}}
+              className="rounded-full border-hairline bg-glass px-6 py-3 text-sm text-foreground"
             >
-              See the ecosystem
+              Express interest
             </Link>
           </div>
         </div>
