@@ -54,7 +54,7 @@ test("consent page does not present manifest status as fresh acceptance", async 
 test("consent metadata names the app domain alias without implying a verified feature release", async () => {
   const source = await readRoute("consent");
 
-  expect(source).toContain("meuus.app domain alias.");
+  expect(source).toContain("meUus.app domain alias.");
   expect(source).not.toContain("bounded app release.");
   expect(source).not.toContain("bounded authenticated app pilot.");
 });
