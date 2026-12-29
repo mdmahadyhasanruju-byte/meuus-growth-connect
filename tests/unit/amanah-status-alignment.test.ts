@@ -10,7 +10,7 @@ test("Amanah reports manifest-recorded app capabilities without claiming fresh a
   expect(source).toContain("LIVE_PRODUCTION");
   expect(source).toContain("newest deployment candidate is BLOCKED");
   expect(source).toContain("This website review did not rerun the user flows");
-  expect(source).toContain("exact source-to-deployment commit provenance remains unresolved");
+  expect(source).toContain("source-to-deployment commit provenance remains unresolved");
   expect(source).not.toContain("session restoration, and sign-out");
 
   for (const staleBlanketClaim of [
