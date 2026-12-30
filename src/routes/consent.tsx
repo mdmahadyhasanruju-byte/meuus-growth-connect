@@ -11,13 +11,13 @@ export const Route = createFileRoute("/consent")({
       {
         name: "description",
         content:
-          "Initial public consent boundary for understanding what is live, what is not live, and what to consider before sharing information with meUus.",
+          "Consent boundary for the meUus public foundation, browser-local Journey, and meUus.app domain alias.",
       },
       { property: "og:title", content: "Consent — meUus" },
       {
         property: "og:description",
         content:
-          "Initial public consent boundary for understanding what is live, what is not live, and what to consider before sharing information with meUus.",
+          "Consent boundary for the meUus public foundation, browser-local Journey, and the meUus.app domain alias, whose served capabilities remain unverified.",
       },
     ],
   }),
@@ -27,8 +27,8 @@ export const Route = createFileRoute("/consent")({
 const CONSENT_POINTS = [
   "Consent means understanding what is live, what is not live, and what happens before sharing information.",
   "Current public Journey is browser-local.",
-  "Current public forms and interest routes are manual review only.",
-  "AI, DLAS, app, account, and cloud features are not fully live unless a page clearly says they are enabled.",
+  "The `/join` interest form prepares a draft email to hello@meuus.org using the name, email, optional phone, and message entered by the visitor. It is not submitted to a meUus backend; nothing is received unless the visitor sends the email. Email-provider and recipient-mailbox handling are outside the verified details on this page.",
+  "The app repository capability manifest marks authentication, Dashboard, Profile, and Journey/Growth Paths as LIVE_PRODUCTION. This is a source status, not fresh end-to-end acceptance and does not establish which capabilities the currently aliased release serves; that release's source provenance is unresolved. Authenticated-record persistence, session restoration, and sign-out were not re-tested in this review. Public AI analysis, DLAS service, payments, subscriptions, rewards, and broader autonomous features are not established as live.",
   "Users can pause, leave, or avoid submitting information.",
   "For minors, guardians or parents should be involved before sharing information.",
 ] as const;
@@ -76,7 +76,7 @@ function ConsentPage() {
           <SectionHeading
             eyebrow="Current consent truth"
             title="Understand the surface before sharing information."
-            subtitle="The current public foundation is intentionally limited. If a future feature needs more information, it should first explain its purpose, use, retention, and removal path."
+            subtitle="The app capability manifest records a bounded set of features as LIVE_PRODUCTION, but that source status is not a fresh end-to-end acceptance test. Each surface must explain what information it uses, why it is needed, how it is handled, and how a person can pause or seek removal before asking for more information."
           />
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {CONSENT_POINTS.map((point) => (
@@ -99,8 +99,8 @@ function ConsentPage() {
               Do not share sensitive personal data without a clear explanation.
             </h2>
             <p className="mt-5 leading-relaxed text-foreground/70">
-              A future feature should clearly explain these points before asking for sensitive
-              personal information.
+              Do not submit sensitive personal information through a feature unless its applicable
+              notice clearly explains these points first.
             </p>
           </div>
           <div className="rounded-3xl border-hairline bg-card/45 p-7">
